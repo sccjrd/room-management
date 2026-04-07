@@ -1,2 +1,4 @@
 # room-management
-BCS @ USI | Bachelor Project
+*A problem that there shouldn't be..*
+
+A project for the USI It Service consisting in redesignin an application for managing the rooms
