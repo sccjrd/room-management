@@ -1,0 +1,232 @@
+\documentclass[]{usiinfbachelorproject}
+
+\captionsetup{labelfont={bf}}
+
+\author{Francesc Jordi Sacco Cremonesi}
+
+\title{Room management}
+\subtitle{A problem that there shouldn't be..}
+\versiondate{\today}
+
+\begin{committee}
+%With more than 1 advisor an error is raised...: only 1 advisor is allowed!
+\advisor[Universit\`a della Svizzera Italiana, Switzerland]{}{Riccardo}{Mantegazzini}
+%You can comment out  these lines if you don't have any assistant
+\assistant[Universit\`a della Svizzera Italiana, Switzerland]{Dr.}{Andrea}{Mocci}
+% \assistant[Universit\`a della Svizzera Italiana, Switzerland]{Title}{AssistantName2}{AssistanSurname2}
+\end{committee}
+
+\abstract {
+% An abstract describing what the prospectus is all about. ``Omit needless words'' \cite{Stru1899a}: It should fit within the page without making the footer of the title page break the page --- otherwise what kind of abstract would it be?
+}
+
+
+\begin{document}
+\maketitle
+
+\section{Introduction} \label{introduction}
+
+% small introduciton ofth eproject, nothing fancy, i could take it from the official USI project? Ill see...
+
+% Migliorare il sistema di gestione delle aule dei vari campus USI, che attualmente viene gestito via il programma interno gestione aule (https://aule.usi.ch) e insieme alla SUPSI con il servizio cloud PLANON (https://supsi-prod.planoncloud.com/) per il Campus EST.  
+ 
+% Questo progetto vorrebbe migliorare l'esperienza lato utente per gestire le prenotazioni delle varie aule.  
+
+\section{System as is} \label{system_as_is}
+
+% So now USI uses two applications depending on the rooms and BE (business entity).
+
+ % Attualmente il programma gestione aule interno vuole essere dismesso, per passare alla gestione con Planon, che offre un'interfaccia grafica con limitazioni lato gestione e personalizzazione. 
+
+
+% Gestione Aule
+% What is current gestione aule, vecchio e lento 
+
+% Planon
+
+% Porgramma introdotto dalla SUPSI per la gestione delle Aule del Campus EST, con cui l'USI si é docuta adattare...
+
+
+\subsection{Why changing it ... if it works don't touch it right?} % issues and why changes
+% why was done this project
+% hwo planon and aule, talk to each, ecc..
+
+% because we can't have custom fields
+
+
+\subsection{Ok ... so how bad could it be...}
+% acrchitecture
+% make the challenges comprehensable
+% domain description
+
+    % Rischio: Interfacciarsi con Planon, Gestione parte ricorsiva, Tempi Insufficienti, Le API hanno un costo in base all'utilizzo 
+
+
+\section{Requirement Analysis}
+
+% requirement analysis
+% requeisity scritti sulla scheda progetto e come 
+% planon
+
+% Obbiettivi operativi 
+
+%     Visualizzare correttamente le prenotazioni di tutte le aule.  
+%     Visualizzare orario di determinate aule in base ai permessi. 
+%     Visualizzare la struttura ad albero degli stabili.  
+%     Creare prenotazioni per tipo (Corso, Private, Pubbliche) come già gestito. 
+%     Creare prenotazioni legata a una facoltà e corso, con l'utilizzo di una griglia con orari specifici di prenotazioni possibili. 
+%     Aggiungere campo lato Planon con info del corso quando c'é una prenotazione tipo corso 
+%     Creare prenotazioni ricorrenti. 
+%     Creare prenotazioni per singoli o multipli giorni. 
+%     Utilizzo della conferma via mail della prenotazione 
+%     Modificare prenotazione (orario, tipo, corso) 
+%     Eliminare prenotazione 
+%     Gestione degli utenti 
+%     Utilizzo di poteri (Lettura, Modifica) 
+%     Utilizzo di gruppi (Prenotazione *facoltá*, Servizio IT, ecc..) 
+%     Utilizzo di Ruoli (Amministratore, Amministratore di gruppo, Utente) 
+
+% Obbiettivi extra 
+%     Utente USI può visualizzare in lettura le prenotazioni delle aule. Se riunione privata apparirà solo Prenotato. 
+%     Utente può visualizzare le prenotazioni a proprio nome direttamente da una homepage. 
+%     Gruppo può essere gestito da un utente scelto (Amministratore di gruppo) 
+%     Aula può avere prenotazioni sovrapposte. (Chiedere un campo prenotazione aule) 
+
+%     Script per prenotazioni.
+
+
+\section{Architecture description}
+% Small stack descripriton
+
+
+% microservices division
+\subsection{Microservices}
+% why was done and what's the current situation
+\subsubsection{PlanonMC}
+
+\subsubsection{RoomManagementMC}
+
+\subsubsection{TeachingMC}
+
+
+\subsection{GUI}
+
+\subsubsection{Frontend technologies}
+
+\subsubsection{Custom Component}
+
+%I've used 
+% Custom component
+
+% Issue on MUI page
+
+
+\subsection{Group and roles}
+% why has been posponed for the moment
+
+% profiling needs to be expanded, for now it's limited and is better off waiting for july
+
+\subsection{Deployment}
+% first project on working pipelines, wow!!
+
+% for now is on dev and staging and not on prod as, when the Profiling will be expanded and group and roles will be defined, the 
+
+\section{User Feedback}
+
+
+\section{Challenges encountered}
+
+% the planon documentation adn logic for recurring events
+
+% Missing propper documentation on how to handle multible BO
+
+% No BO real definition, had to figure it out wiht Postman and GUI adnd what each fileds corresponded to, or what CODES actually meant as i couldn't find any propper defition of each
+
+
+\section{Future Implementation}
+\subsection{What's the feedback}
+\subsection{What's missing}
+\subsection{What's the future}
+
+
+
+
+
+\newpage
+\appendix
+
+\section{Material}
+\input{chapters/appendix}
+
+
+
+
+% ---- Project Template ---------------------------------------------------------------------------------------
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%
+% \section{Introduction} \label{introduction}
+% %%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \subsection{General issues}
+
+% Latex is not so complex. If you aren't familiar with it just spend some time in googling for latex commands (e.g. font formats, tables, figures, items,\dots).
+
+% \subsection{Getting started}
+% In order to use the bachelor thesis template, be sure that the following files are present in your working directory:
+% \begin{itemize}
+% \item usiinfbachelorproject.cls (The latex template)
+% \item logo-info.pdf (The logo figure)
+% \item references.bib (The references file)\\
+% \end{itemize}
+
+% \subsection {Compilation issues}
+
+% If you are not familiar with Tex, I advise you to download TexShop for Mac OS.\\
+% To include the references and display them in the final pdf, you have first to typeset this file with \textit{LaTex} (ComboBox upper left, if you use TexShop), then with \textit{BibTex} and finally again with \textit{LaTex}.\\
+% In order to resolve figures/table/\dots~references you have to run 2 times the (latex) typeset.
+
+% \subsection {Document structure}
+
+% Some basic sections:
+% \begin{itemize}
+% \item Introduction (including Motivation)
+% \item State of the Art
+% \item Project requirements and analysis
+% \item Project design (top-down)
+% \item Implementation issues (bottom-up)
+% \item Tests (methodology, results, comments)
+% \item Conclusions and future work or possible developments
+% \end{itemize} 
+
+% \subsection {Some examples}
+
+% \textbf{Figure ~\ref{fig:USILogo}} shows how to insert figures in the document.
+
+% \begin{figure} [h]
+% \centering
+% \includegraphics[width=0.5\textwidth]{logo-info.pdf}
+% \caption{Caption of the figure}
+% \label{fig:USILogo}
+% \end{figure}
+
+% \noindent\textbf{Table ~\ref{tab:numbers}} shows how to insert tables in the document.
+
+% \begin{table}[h]
+% \centering
+% \scalebox {0.8} {
+% \begin{normalsize}\begin{tabular}{l|lll}
+% \textbf{Col 1} & \textbf{Col 2} & \textbf{Col 3} & \textbf{Col 4}\\
+% \hline
+% 1 & 2 & 3 & Goofy\\
+% 4 & 5 & 6 & Mickey
+% \end{tabular}
+% \end{normalsize}
+% }
+% \caption{Caption of the table}
+% \label{tab:numbers}
+% \end{table}
+%%%%%
+% \bibliographystyle{abbrv}
+% \bibliography{references}
+
+\end{document}
