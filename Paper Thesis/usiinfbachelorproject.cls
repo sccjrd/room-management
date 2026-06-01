@@ -238,6 +238,10 @@
 \RequirePackage{textcomp}
 \RequirePackage{url}
 \RequirePackage{amsmath}
+\RequirePackage{float}
+\RequirePackage{caption}
+\RequirePackage{glossaries}
+\RequirePackage{subcaption}
 %%% switch on hyperref support
 \ifthenelse{\boolean{@hypermode}}{%
 \RequirePackage[unicode,plainpages=false,pdfpagelabels,breaklinks]{hyperref}
