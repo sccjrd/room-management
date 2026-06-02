@@ -10,3 +10,5 @@
 *.bbl
 .gitignore
 *.blg
+*.minted
+architecture.md

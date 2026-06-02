@@ -148,6 +148,9 @@
 \stepcounter{assistants}
 }
 
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
 %%% additional titlepage content commands
 \newcommand{\subtitle}[1]{\gdef\@subtitle{#1}\setboolean{@subtitle}{true}}
 \renewcommand\abstract[1]{\def\@abstract{\\#1}}
@@ -242,6 +245,7 @@
 \RequirePackage{caption}
 \RequirePackage{glossaries}
 \RequirePackage{subcaption}
+\RequirePackage{minted}
 %%% switch on hyperref support
 \ifthenelse{\boolean{@hypermode}}{%
 \RequirePackage[unicode,plainpages=false,pdfpagelabels,breaklinks]{hyperref}

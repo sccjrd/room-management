@@ -25,340 +25,40 @@ This thesis presents the redesign of the room reservation experience at USI, rep
 \tableofcontents
 \listoffigures
 \newpage
+
+
 \section{Introduction}\label{introduction}
-This work focuses on usability and operational fit. While Planon remains the authoritative system for reservations, its interface is designed for broad facilities management and is not optimized for the day-to-day tasks of staff and students. The goal is therefore to enhance the user experience and user interface for managing reservations on all reservable units of the Università della Svizzera italiana (USI)\cite{usi-website}, building a Inside business application following the USI IT Service Business Applications Development Team standard\cite{usi-it-service}, preserving institutional integration and governance while providing a faster, clearer, and more task-oriented experience for classroom bookings at USI.
-
-
-
+\input{chapters/introduction.tex}
 
 \section{System as is}\label{system_as_is}
-The current in-house classroom management system, Gestione Aule\cite{usi-gestione-aule}, is due to be phased out in favour of Planon\cite{planon-wikipedia}.
-Planon is a developer and supplier of software for building management, including real estate and facilities management, such as Integrated Workplace Management System (IWMS), CMMS and CAFM systems. ``No one knows what it means but it's provocative''.
-The University of Applied Sciences and Arts of Southern Switzerland (SUPSI)\cite{supsi-website} started using this software, first on-prem and then moving on the cloud version, in order to manage the business side of the university.
-As USI and SUPSI share some classrooms in the East Campus in Lugano\cite{usi-east-campus}, USI had to adapt to the software and started using it, but only for certain Reservation Units and only by certain people. 
+\input{chapters/system-as-is.tex}
 
+\section{Requirement Analysis}\label{requirement-analysis}
+\input{chapters/requirement-analysis.tex}
 
-
-\subsection{Why changing it \ldots if it works don't touch it, right?}\label{IWDTIR}
-\paragraph{\textbf{Planon}}
-Planon is powerful but generic. It exposes many modules and workflows that are not relevant for classroom scheduling, which makes the reservation flow slower and harder to learn. In the cloud version, customization is limited, especially for custom fields and UI changes, so it is difficult to tailor the interface to USI-specific policies (courses, academic units, reservation types). As a result, simple tasks require navigating multiple screens and terminology that is not aligned with the university context.
-% TODO: Talk more shit about the UI of planon and how is unintuitive, Talk more about how Planon works, lookup at the descriptiof the API and maybe the Documentation online.
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{images/planon-graphical-planner.png}
-    \caption{Planon Graphical Planner view for the East Campus Reservable Spaces}\label{fig:planon-graphical-planner}
-\end{figure}
-
- 
-
-\paragraph{Gestione Aule}
-\noindent Gestione Aule, on the other hand, is a system built in 2009 for the local context. It matches the domain better but has become technically outdated. The UI is not responsive, the interaction model is slow, and the user experience does not scale to current expectations. The system also lacks modern integration patterns and makes it hard to evolve features such as recurring reservations, advanced permissions, and richer metadata.
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{images/gestione-aule.png}
-    \caption{Gestione Aule view for the Red Building rooms}\label{fig:gestione-aule}
-\end{figure}
-% TODO: talk more shit but not so much about Pain to use Gestione Aule (maybe also quickly mention what stack it's running on)
-
-\subsection{Ok \ldots so how bad could it be?}\label{HBCB}
-% acrchitecture
-% make the challenges comprehensable
-% domain description
-% Rischio: Interfacciarsi con Planon, Gestione parte ricorsiva, Tempi Insufficienti, Le API hanno un costo in base all'utilizzo 
-The hardest part is integration. At first there are two types of Business Object: reservation created in Planon (UsrReservationMeetingRoom) and reservation imported (UsrReservationImported). Both are very similar Data Transfer Objects (DTO), with the main difference being that a UsrReservationImported cannot be modified from the GUI, and this is where the reason of all the issues and the sync between Planon and Gestione Aule comes to. The synchronization strategy uses Planon-provided scripts, that re-import reservations in batches: in the first round, all reservations are marked. then the total amount of the reservations is processed, creating them again as imported. The delta remains marked as unfulfilled, and in a third round, the unfulfilled reservations are canceled. In the next full round, the new reservation will be added and saved. This workflow preserves Planon as the source of truth but adds complexity.  
-Another risk is recurrence. Planon does not expose high-level recurrence rules via the API; instead, how i learned thought the hard way, each occurrence must be created explicitly. This shifts responsibility to the application: it must expand recurrence rules into individual dates, manage batch creation, and handle partial failures. These constraints affect both UI design and backend orchestration.
-
-\section{Requirement Analysis}
-% requirement analysis
-% requeisity scritti sulla scheda progetto e come 
-% planon
-
-% OBBIETTIVI OPERATIVI
-%     Visualizzare correttamente le prenotazioni di tutte le aule.  
-%     Visualizzare orario di determinate aule in base ai permessi. 
-%     Visualizzare la struttura ad albero degli stabili.  
-%     Creare prenotazioni per tipo (Corso, Private, Pubbliche) come già gestito. 
-%     Creare prenotazioni legata a una facoltà e corso, con l'utilizzo di una griglia con orari specifici di prenotazioni possibili. 
-%     Aggiungere campo lato Planon con info del corso quando c'é una prenotazione tipo corso 
-%     Creare prenotazioni ricorrenti. 
-%     Creare prenotazioni per singoli o multipli giorni. 
-%     Utilizzo della conferma via mail della prenotazione 
-%     Modificare prenotazione (orario, tipo, corso) 
-%     Eliminare prenotazione 
-%     Gestione degli utenti 
-%     Utilizzo di poteri (Lettura, Modifica) 
-%     Utilizzo di gruppi (Prenotazione *facoltá*, Servizio IT, ecc..) 
-%     Utilizzo di Ruoli (Amministratore, Amministratore di gruppo, Utente) 
-% OBBIETTIVI EXTRA
-%     Utente USI può visualizzare in lettura le prenotazioni delle aule. Se riunione privata apparirà solo Prenotato. 
-%     Utente può visualizzare le prenotazioni a proprio nome direttamente da una homepage. 
-%     Gruppo può essere gestito da un utente scelto (Amministratore di gruppo) 
-%     Aula può avere prenotazioni sovrapposte. (Chiedere un campo prenotazione aule) 
-%     Script per prenotazioni.
-
-
-% RESERVAITON TYPES:
-% tipo 1												
-% prenotazioni classiche senza limiti												
-% tipo 2												
-% non ricordo 												
-% tipo 3												
-% corso Lugano -> griglia oraria per com, eco , info -> possibilità di legare i corsi	
-% tipo 4												
-% corso  accademia -> griglia oraria accademia -> possibilità di legare i corsi				
-% tipo 5												
-% non ricordo												
-% tipo 6 												
-% corso biomed -> -> possibilità di legare i corsi -> orari liberi									
-% tipo 7 												
-% corso FTL -> griglia FTL -> possibilità di legare i corsi				
-The system requirements are derived from the current project plan sheet and the limitations of both Planon and Gestione Aule. The core functional requirements are:
-\begin{itemize}
-\item Visualize reservations for all reservable rooms with fast response times.
-\item Filter and display reservations based on user permissions and roles.
-\item Browse the building structure and rooms in a hierarchical tree.
-\item Create reservations by type (course, private, public) and link courses to reservations when required.
-\item Support recurring reservations and multi-day bookings.
-\item Edit and delete reservations with full auditability.
-\item Manage user authorizations with roles, groups, and powers.
-\end{itemize}  
-Additional requirements include providing confirmation by email for specific reservation types, a only-classrooms read-only interface and.
-
-
-\section{Architecture description}
-% Small stack descripriton
-% used the IT service inside,  
-% hwo coul di know how to approach it and work with it
-The application is built around a USI React template application and a set of internal microservices. The frontend is responsible for user interaction, scheduling, and validation, while the backend exposes GraphQL API that aggregates multiple institutional services. The overall architecture keeps Planon as the source of truth for reservations and uses dedicated microservices for people, courses, roles and configurations.
-
-\paragraph{Inside} 
-% what is inside, is the stakc used by the USI it service  Business Applications Development  team, tha t luckly i had the opportunity to work with in the past months, where I learned a lot in the real life enviroment.
-
-\subsection{Microservices}
-% inside backend description. so C# dotnet microservices with Graphql
-% microservices division
-% why was done build aorund this and what's the current situation
-% calls that handle as backend (graphql) and calls that are mean to be exposed to other microservices (graphqlkey)
-\subsubsection{PlanonMC}
-
-% Planon REST API
-% The Planon application supports REST API, but what does that mean? It allows you
-% to create an interface that is best suited for machine-to-machine communication. The
-% difference between these protocols is that REST API is much more efficient and requires
-% fewer calls to the application.
-% The Planon REST API only makes use of the POST method. In addition, it uses
-% parameters for the four CRUD operations: Create, Retrieve, Update, and Delete.
-% The Planon REST API is designed with system-to-system communication in mind.
-% With the Planon REST API, a user can define the response for an API request based on
-% a Planon business object (BO).
-% All operations on BOs are triggered by so-called Business Object Methods (BOMs).
-% These BOMs are there to manipulate the BO they belong to. The Planon REST API
-% supports this.
-% The Planon REST API has three generic endpoints:
-% • /execute - used for executing BOMs
-% • /lookup - the standard Planon Lookup functionality
-% • /changeState - for doing state changes on a BO
-% To keep more in line with a standard REST API we also created three endpoints for
-% Read, Update and Delete, which are in fact redirects to the /execute endpoint.
-% • /read
-% • /update
-% • /delete
-% • /upload
-% • /download
-% Because there are various Add BOMs in all Planon BOs, it was decided not to create a /
-% create endpoint to avoid confusion. If creates are allowed for a BOM, these can be found
-% in the list of methods to execute.
-PlanonMC is the internal microservice that exposes Planon functionality through GraphQL calls. It isolates the rest of the system from the Planon REST API, which operates via Business Object Methods (BOMs) and endpoints such as \texttt{/execute}, \texttt{/lookup}, and \texttt{/changeState}. This facade makes it possible to invoke Planon operations using typed GraphQL queries and hides low-level details such as BOM names, request formats, and API keys.  
-  
-\noindent The reservation domain includes two main Planon business objects: \texttt{UsrReservationMeetingRoom} for native reservations and \texttt{UsrReservationImported} for imported reservations. This distinction is essential for synchronization with USI systems, since imported reservations cannot be edited directly in the Planon UI.
-
-
-\paragraph{API Calls}
-%what api callss did I integrate
-
-\paragraph{Recurring reservations}
- % how BomRepeatOrder works.
-
-%  confirm my understanding:
-
-% From your explanation and my testing, it seems recurrence is handled by calling BomRepeatOrder multiple times, each time with a different REPEAT_BEGINDATE, effectively creating each occurrence individually and linking them to the same group.
-
-
-
-% However, I’m trying to reconcile this with the behavior in the UI (Schedule dialog), where users can define recurrence rules such as:
-
-% frequency (daily / weekly / monthly)
-% interval (every X days/weeks)
-% end condition (date or number of occurrences)
-
-% Is there any API or BOM that allows defining recurrence rules (similar to the UI), instead of manually generating all dates?
-% No, we have to call "BomRepeatOrder" API for each day.
-% Or is the expected approach via the API always to:
-% calculate the recurrence dates externally, and
-% call BomRepeatOrder once per occurrence (optionally via batch)?
-% Yes, this is option. In the background it does it but this is not available on the API
-
-Recurring reservations are not defined as a single rule in the Planon API. Instead, the client must generate each occurrence and call \texttt{BomRepeatOrder} for every date, passing \texttt{REPEAT\_BEGINDATE}. For efficiency, occurrences can be created in a batch request. This means recurrence logic (weekly rules, end dates, exceptions) is implemented in the Room Management stack rather than in Planon itself.
-
-\begin{figure} [H]
-    \centering
-    \includegraphics[width=1\linewidth]{images/recurrring-event-creation-example.png}
-    \caption{Batch request of BomRepeatOrder API call}\label{fig:recurrring-event-creation-example}
-\end{figure}
-
-% Example 
-
-% URL: 
-
-% https://supsi-acc.planoncloud.com/sdk/system/rest/v2/batch
-
-% Request: POST:
-
-% Request Body:
-
-% {
-
-%     "requests": [
-
-%         {
-
-%             "id": 1,
-
-%             "url": "/execute/UsrReservationMeetingRoom/BomRepeatOrder",
-
-%             "body": {
-
-%                 "filter": {
-
-%                     "Syscode": {
-
-%                         "eq": 381347
-
-%                     }
-
-%                 },
-
-%                 "arguments": {
-
-%                     "REPEAT_BEGINDATE":"2026-05-10"
-
-%                 }
-
-%             }
-
-%         },
-
-%         {
-
-%             "id": 2,
-
-%             "url": "/execute/UsrReservationMeetingRoom/BomRepeatOrder",
-
-%             "body": {
-
-%                 "filter": {
-
-%                     "Syscode": {
-
-%                         "eq": 381347
-
-%                     }
-
-%                 },
-
-%                 "arguments": {
-
-%                     "REPEAT_BEGINDATE": "2026-05-11"
-
-%                 }
-
-%             }
-
-%         }
-
-%     ]
-
-% }
-
-
-\subsubsection{RoomManagementMC}
-RoomManagementMC is the primary backend for the project. It exposes the GraphQL API consumed by the frontend, orchestrates reservation workflows, and enforces access control through powers and roles. It also stores local configuration such as reservation types and time slots, and it delegates all space and reservation operations to PlanonMC.
-
-Because Planon does not provide a complete domain model for the USI workflow, the service uses custom data fields to store application-specific metadata (for example requester identity or course details) directly on reservations. This keeps Planon as the source of truth while allowing the UI to present the domain in USI terms.
-\paragraph{Custom Data}
-%i had to use custom data to have the user
-
-\subsubsection{TeachingMC}
-% search course adn semester information
-TeachingMC provides academic data such as management units, courses, and the current academic year. These datasets are used to constrain reservation types and to ensure that course-based bookings are validated against official teaching information. This microservice is essential for aligning reservations with academic structures.
-\subsubsection{ProfilingMC}
-\paragraph{Group and roles}
-% why has been posponed for the moment
-% profiling needs to be expanded, for now it's limited and is better off waiting for july
-ProfilingMC supplies roles, groups, and powers. These attributes drive access control in both the UI and the backend (for example, who can create, edit, or view reservations). At the time of this project, profiling capabilities were still being expanded, which is why some authorization features are staged for later rollout.
-\subsubsection{SeedsMC}
-SeedsMC is the identity data source used to search people and resolve user details. It is used in features such as authorization management and reservation ownership, and it supports the UI when assigning permissions or looking up requestors.
-\subsection{GUI}
-% frontend structure with Custom template , with React with JS , MUI as graphical framework and custom packages.
-The frontend is a React 19 single page application built with Vite and Material UI. It integrates with the backend using Apollo Client and manages client state with Redux. The application is divided into feature modules for reservations and settings, and it supports internationalization and form validation through established libraries. The UI is designed to prioritize response speed , crearlyness and the workflow with how USI staff book rooms.
-\subsubsection{Frontend technologies}
-The key frontend technologies are React 19, React Router, Redux Toolkit, Apollo Client, and Material UI (wiht a MUI X 7 Premium Academic License). Forms are implemented with React Hook Form and validated with Yup. Dates are handled with date-fns, and translations use i18next. These choices provide a modern and maintainable stack while remaining consistent with the broader IT Service ecosystem.
-\subsubsection{Custom Component}
-% as MUI is going to release it's beta of the scheduler component in June, and it made no sense in my opinion to buy one for this project, i chose to inspect the current alpha that was released of it and created a custom version of the component.
-
-% this component is a scheduler day view with resources as columns. As resources in the MUI template we refer to the Reservable Units....
-% I've used a  Custom component
-% Issue on MUI page
-Because the MUI Scheduler component was not yet stable at the time of development, a custom scheduling view was built using the curent MUI scheduler-headless package. The component renders a day-based grid with reservable units as columns and time slots as rows. This layout matches the mental model of room planners and provides a faster way to scan availability, create reservations, and inspect details than the standard Planon UI.
-%TODO: talk more abput the features of the component, how i reallly build it around and the reason i put around
-
-\subsection{Deployment}
-% first project on working pipelines, wow!!
-% for now is on dev and staging and not on prod as, when the Profiling will be expanded and group, powers and roles will be defined 
-The frontend is built with Vite and deployed as static files on IIS under the base path \texttt{/room-management}. Separate builds are produced for development, staging, and production, each targeting the corresponding backend endpoint. The current rollout includes development and staging; production is planned once the profiling service is fully aligned with the required roles and groups.
+\section{Architecture description}\label{architecture-description}
+\input{chapters/architecture-description.tex}
 
 
 \section{Challenges encountered}
-% the planon documentation adn logic for recurring events
-% Missing propper documentation on how to handle multible BO
-% No BO real definition, had to figure it out wiht Postman and GUI adnd what each fileds corresponded to, or what CODES actually meant as i couldn't find any propper defition of each
-% how to distribute the various microservices
-% building the custom componetn with MUI but at the end was fum and it's usefull
-% the requirements seemed easy at the beginnin but they spread and got out of hand to handle with few guideline
-% understiang  the recurring event
-Several challenges influenced the project. Planon documentation is limited and often assumes knowledge of internal business object definitions. Recurring reservations require client-side expansion into individual occurrences, which complicates the workflow and error handling. Mapping between multiple microservices (rooms, courses, people, permissions) required careful orchestration to keep the UI responsive. On the frontend, the lack of a ready-made scheduler component led to the design and implementation of a custom scheduling view. Finally, requirements evolved during development, which required continuous refinement of both the UI and backend integration.
+\input{chapters/challenges-encountered.tex}
+
 
 \section{User Feedback}
-% user testing it jere very happy to see how fast was the response of the reservations and the UI.
-% 14 inch laptop users suggested to make the UI smaller, as the scheduelr component was getting kinda tight and 
-Early user testing was positive, especially regarding performance and clarity. Users highlighted that the reservation view responds faster and is easier to navigate than both Planon and Gestione Aule. Feedback from staff working on smaller screens suggested increasing layout density or offering compact modes, as the scheduler view can feel tight on 14-inch laptops. These insights are being used to prioritize responsive adjustments.
+\input{chapters/user-feedback.tex}
+
 
 \section{Now what}
-% \section{To be continued...}
-\subsection{The feedback}
-% THe feedback givem from the colegues at work
- Feedback confirms that the new interface is easier to learn and significantly faster to use. The most common suggestions focused on layout density and small-screen ergonomics, which will be addressed by introducing compact view options and improved sidebar controls. This will be resolved when MUI will release stable in July the Scheduler Component.
-\subsection{What's missing}
-% what si acutally missing from the plan
-Two areas are still incomplete. First, the profiling service must fully expose groups and roles so that authorization features can be finalized. Second, some advanced settings (such as bulk room administration and expanded audit reporting) are not yet available in the UI. These items are required before a full production rollout.
+\input{chapters/now-what.tex}
 
-\subsection{The future}
-% what will be done from july till the realse date TBC
-
-% thinking again i would have call it Rooms  instead of Room Managment, but it's ok....
-
-% add the send by email when making a crud operation on a reservation based on the interested people. Make custom email for recurring events, so 100 emails won't be sent but just one with the dates
-Next steps include finalizing role-based permissions, completing production hardening, and rolling out the system to all campuses. On the frontend, the scheduler will continue to evolve as upstream components mature, and the UI will receive density and accessibility improvements. A longer-term goal is to refine notification handling so that recurring reservations can trigger a single consolidated email instead of multiple individual messages.
 \section{Conclusion}
-% small conclusion on my project, what i've learned and the thanks
-This project shows how a focused user experience can be built on top of complex institutional infrastructure. By integrating multiple microservices, preserving Planon as the system of record, and delivering a dedicated scheduling UI, the solution improves both usability and operational fit. The work also highlights the trade-offs of adapting a facilities-management platform to a narrow academic workflow. The resulting application provides a solid foundation for future enhancements and a clear path toward production deployment.
-
+\input{chapters/conclusion.tex}
 
 \newpage
 \appendix
 
 \section{Extra Images}
-\input{chapters/images}
+\input{chapters/extra-images.tex}
 
 
 \bibliographystyle{abbrv}
