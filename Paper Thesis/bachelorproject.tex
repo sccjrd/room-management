@@ -11,16 +11,12 @@
 \versiondate{\today}
 
 \begin{committee}
-%With more than 1 advisor an error is raised...: only 1 advisor is allowed!
 \advisor[Universit\`a della Svizzera Italiana, Switzerland]{}{Riccardo}{Mantegazzini}
-%You can comment out  these lines if you don't have any assistant
 \assistant[Universit\`a della Svizzera Italiana, Switzerland]{Dr.}{Andrea}{Mocci}
-% \assistant[Universit\`a della Svizzera Italiana, Switzerland]{Title}{AssistantName2}{AssistanSurname2}
 \end{committee}
 
 \abstract{
-% An abstract describing what the prospectus is all about. ``Omit needless words'' \cite{Stru1899a}: It should fit within the page without making the footer of the title page break the page --- otherwise what kind of abstract would it be?
-This thesis presents the redesign of the room reservation experience at USI, replacing the legacy Gestione Aule workflow and reducing the operational friction of Planon. The project delivers a USI Inside application, with Planon REST-API. The new system improves usability, makes recurring reservations reliable, and enforces role-based access through institutional services. The work covers requirements analysis, system architecture, integration with multiple microservices, and the implementation of a custom scheduling UI tailored to university classrooms. The result is a modern, responsive interface that aligns with existing institutional data sources (courses, people, management units) while keeping Planon as the source of truth for reservations. The project also highlights the challenges of integrating a facilities-management platform into a focused academic use case and proposes steps toward production readiness.
+This thesis presents the redesign of the room reservation experience at USI, replacing the legacy Gestione Aule workflow and reducing the operational friction of Planon. The project delivers a USI Inside application integratomg Planon REST-API. The new system improves usability, makes recurring reservations reliable, and enforces role-based access through institutional services. The work covers requirements analysis, system architecture, integration with multiple microservices, and the implementation of a custom scheduling UI tailored to university classrooms. The result is a modern, responsive interface that aligns with existing institutional data sources (courses, people, management units) while keeping Planon as the source of truth for reservations. The project also highlights the challenges of integrating a facilities-management platform into a focused academic use case and proposes steps toward production readiness.
 }
 
 
@@ -30,34 +26,30 @@ This thesis presents the redesign of the room reservation experience at USI, rep
 \listoffigures
 \newpage
 \section{Introduction}\label{introduction}
-% small introduciton of the project, nothing fancy, i could take it from the official USI project? I'll see...
-% Migliorare il sistema di gestione delle aule dei vari campus USI, che attualmente viene gestito via il programma interno gestione aule (https://aule.usi.ch) e insieme alla SUPSI con il servizio cloud PLANON (https://supsi-prod.planoncloud.com/) per il Campus EST.  
-% Questo progetto vorrebbe migliorare l'esperienza lato utente per gestire le prenotazioni delle varie aule.  
-This work focuses on usability and operational fit. While Planon remains the authoritative system for reservations, its interface is designed for broad facilities management and is not optimized for the day-to-day tasks of students and staff. The goal is therefore to enhance the user experience and user interface for managing reservations on all reservable units of the \href{https://www.usi.ch}{Università della Svizzera italiana} (USI), building a business application with the \href{https://search.usi.ch/en/organisational-units/427/it-service}{USI IT Service} Business Applications Development Team, directed by \href{http://usi.to/nqs}{Giacomo Toffetti}, preserving institutional integration and governance while providing a faster, clearer, and more task-oriented experience for classroom bookings at USI.
+This work focuses on usability and operational fit. While Planon remains the authoritative system for reservations, its interface is designed for broad facilities management and is not optimized for the day-to-day tasks of staff and students. The goal is therefore to enhance the user experience and user interface for managing reservations on all reservable units of the Università della Svizzera italiana (USI)\cite{usi-website}, building a Inside business application following the USI IT Service Business Applications Development Team standard\cite{usi-it-service}, preserving institutional integration and governance while providing a faster, clearer, and more task-oriented experience for classroom bookings at USI.
 
 
 
 
 \section{System as is}\label{system_as_is}
-The current in-house classroom management system, \href{https://aule.usi.ch/}{Gestione Aule}, is due to be phased out in favour of \href{https://en.wikipedia.org/wiki/Planon}{Planon}.
+The current in-house classroom management system, Gestione Aule\cite{usi-gestione-aule}, is due to be phased out in favour of Planon\cite{planon-wikipedia}.
 Planon is a developer and supplier of software for building management, including real estate and facilities management, such as Integrated Workplace Management System (IWMS), CMMS and CAFM systems. ``No one knows what it means but it's provocative''.
-The \href{www.supsi.ch}{University of Applied Sciences and Arts of Southern Switzerland} (SUPSI) started using this software, first on-prem and then moving on the cloud version, in order to manage the business side of the university.
-As USI and SUPSI share some classrooms in the \href{https://www.usi.ch/en/university/where-to-find-us/lugano-east-campus}{East Campus} in Lugano, USI had to adapt to the software and started using it, but only for certain Reservation Units and only by certain people. 
+The University of Applied Sciences and Arts of Southern Switzerland (SUPSI)\cite{supsi-website} started using this software, first on-prem and then moving on the cloud version, in order to manage the business side of the university.
+As USI and SUPSI share some classrooms in the East Campus in Lugano\cite{usi-east-campus}, USI had to adapt to the software and started using it, but only for certain Reservation Units and only by certain people. 
 
 
 
-\subsection{Why changing it \ldots if it works don't touch it, right?} 
-% issues and why changes, why was done this project, hwo planon and aule, talk to each, ecc.., why we can't have custom fields
-\paragraph{Planon}
+\subsection{Why changing it \ldots if it works don't touch it, right?}\label{IWDTIR}
+\paragraph{\textbf{Planon}}
 Planon is powerful but generic. It exposes many modules and workflows that are not relevant for classroom scheduling, which makes the reservation flow slower and harder to learn. In the cloud version, customization is limited, especially for custom fields and UI changes, so it is difficult to tailor the interface to USI-specific policies (courses, academic units, reservation types). As a result, simple tasks require navigating multiple screens and terminology that is not aligned with the university context.
-
+% TODO: Talk more shit about the UI of planon and how is unintuitive, Talk more about how Planon works, lookup at the descriptiof the API and maybe the Documentation online.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.75\linewidth]{images/planon-graphical-planner.png}
     \caption{Planon Graphical Planner view for the East Campus Reservable Spaces}\label{fig:planon-graphical-planner}
 \end{figure}
-\noindent As can be partially imagined from the screenshot of the interface, it's not very intuitive. The drawer lists all the Business Section that Planon can handle. There are two types of reservations pages, from where you can handle different reservation sections. 
-% TODO: Talk more shit about the UI of planon and how is unintuitive, Talk more about how Planon works, lookup at the descriptiof the API and maybe the Documentation online.
+
+ 
 
 \paragraph{Gestione Aule}
 \noindent Gestione Aule, on the other hand, is a system built in 2009 for the local context. It matches the domain better but has become technically outdated. The UI is not responsive, the interaction model is slow, and the user experience does not scale to current expectations. The system also lacks modern integration patterns and makes it hard to evolve features such as recurring reservations, advanced permissions, and richer metadata.
@@ -68,7 +60,7 @@ Planon is powerful but generic. It exposes many modules and workflows that are n
 \end{figure}
 % TODO: talk more shit but not so much about Pain to use Gestione Aule (maybe also quickly mention what stack it's running on)
 
-\subsection{Ok \ldots so how bad could it be?}
+\subsection{Ok \ldots so how bad could it be?}\label{HBCB}
 % acrchitecture
 % make the challenges comprehensable
 % domain description
@@ -134,10 +126,19 @@ Additional requirements include providing confirmation by email for specific res
 
 
 \section{Architecture description}
-% Small stack descripriton, used the IT service inside, hwo coul di know how to approach it and work with it
+% Small stack descripriton
+% used the IT service inside,  
+% hwo coul di know how to approach it and work with it
 The application is built around a USI React template application and a set of internal microservices. The frontend is responsible for user interaction, scheduling, and validation, while the backend exposes GraphQL API that aggregates multiple institutional services. The overall architecture keeps Planon as the source of truth for reservations and uses dedicated microservices for people, courses, roles and configurations.
+
+\paragraph{Inside} 
+% what is inside, is the stakc used by the USI it service  Business Applications Development  team, tha t luckly i had the opportunity to work with in the past months, where I learned a lot in the real life enviroment.
+
 \subsection{Microservices}
-% inside backend description. so C# dotnet microservices with Graphql, microservices division, why was done build aorund this and what's the current situation
+% inside backend description. so C# dotnet microservices with Graphql
+% microservices division
+% why was done build aorund this and what's the current situation
+% calls that handle as backend (graphql) and calls that are mean to be exposed to other microservices (graphqlkey)
 \subsubsection{PlanonMC}
 
 % Planon REST API
@@ -170,6 +171,10 @@ The application is built around a USI React template application and a set of in
 PlanonMC is the internal microservice that exposes Planon functionality through GraphQL calls. It isolates the rest of the system from the Planon REST API, which operates via Business Object Methods (BOMs) and endpoints such as \texttt{/execute}, \texttt{/lookup}, and \texttt{/changeState}. This facade makes it possible to invoke Planon operations using typed GraphQL queries and hides low-level details such as BOM names, request formats, and API keys.  
   
 \noindent The reservation domain includes two main Planon business objects: \texttt{UsrReservationMeetingRoom} for native reservations and \texttt{UsrReservationImported} for imported reservations. This distinction is essential for synchronization with USI systems, since imported reservations cannot be edited directly in the Planon UI.
+
+
+\paragraph{API Calls}
+%what api callss did I integrate
 
 \paragraph{Recurring reservations}
  % how BomRepeatOrder works.
@@ -352,82 +357,12 @@ This project shows how a focused user experience can be built on top of complex 
 \newpage
 \appendix
 
-\section{Material}
-\input{chapters/appendix}
-
-
 \section{Extra Images}
 \input{chapters/images}
 
 
+\bibliographystyle{abbrv}
+\bibliography{references}
 
 
-
-% ---- Project Template ---------------------------------------------------------------------------------------
-
-% %%%%%%%%%%%%%%%%%%%%%%%%%
-% \section{Introduction} \label{introduction}
-% %%%%%%%%%%%%%%%%%%%%%%%%%
-
-% \subsection{General issues}
-
-% Latex is not so complex. If you aren't familiar with it just spend some time in googling for latex commands (e.g. font formats, tables, figures, items,\dots).
-
-% \subsection{Getting started}
-% In order to use the bachelor thesis template, be sure that the following files are present in your working directory:
-% \begin{itemize}
-% \item usiinfbachelorproject.cls (The latex template)
-% \item logo-info.pdf (The logo figure)
-% \item references.bib (The references file)\\
-% \end{itemize}
-
-% \subsection {Compilation issues}
-
-% If you are not familiar with Tex, I advise you to download TexShop for Mac OS.\\
-% To include the references and display them in the final pdf, you have first to typeset this file with \textit{LaTex} (ComboBox upper left, if you use TexShop), then with \textit{BibTex} and finally again with \textit{LaTex}.\\
-% In order to resolve figures/table/\dots~references you have to run 2 times the (latex) typeset.
-
-% \subsection {Document structure}
-
-% Some basic sections:
-% \begin{itemize}
-% \item Introduction (including Motivation)
-% \item State of the Art
-% \item Project requirements and analysis
-% \item Project design (top-down)
-% \item Implementation issues (bottom-up)
-% \item Tests (methodology, results, comments)
-% \item Conclusions and future work or possible developments
-% \end{itemize} 
-
-% \subsection {Some examples}
-
-% \textbf{Figure ~\ref{fig:USILogo}} shows how to insert figures in the document.
-
-% \begin{figure} [h]
-% \centering
-% \includegraphics[width=0.5\textwidth]{logo-info.pdf}
-% \caption{Caption of the figure}
-% \label{fig:USILogo}
-% \end{figure}
-
-% \noindent\textbf{Table ~\ref{tab:numbers}} shows how to insert tables in the document.
-
-% \begin{table}[h]
-% \centering
-% \scalebox {0.8} {
-% \begin{normalsize}\begin{tabular}{l|lll}
-% \textbf{Col 1} & \textbf{Col 2} & \textbf{Col 3} & \textbf{Col 4}\\
-% \hline
-% 1 & 2 & 3 & Goofy\\
-% 4 & 5 & 6 & Mickey
-% \end{tabular}
-% \end{normalsize}
-% }
-% \caption{Caption of the table}
-% \label{tab:numbers}
-% \end{table}
-%%%%%
-% \bibliographystyle{abbrv}
-% \bibliography{references}
 \end{document}
