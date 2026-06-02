@@ -1,0 +1,268 @@
+
+
+% Planon REST API
+% The Planon application supports REST API, but what does that mean? It allows you
+% to create an interface that is best suited for machine-to-machine communication. The
+% difference between these protocols is that REST API is much more efficient and requires
+% fewer calls to the application.
+% The Planon REST API only makes use of the POST method. In addition, it uses
+% parameters for the four CRUD operations: Create, Retrieve, Update, and Delete.
+% The Planon REST API is designed with system-to-system communication in mind.
+% With the Planon REST API, a user can define the response for an API request based on
+% a Planon business object (BO).
+% All operations on BOs are triggered by so-called Business Object Methods (BOMs).
+% These BOMs are there to manipulate the BO they belong to. The Planon REST API
+% supports this.
+% The Planon REST API has three generic endpoints:
+% • /execute - used for executing BOMs
+% • /lookup - the standard Planon Lookup functionality
+% • /changeState - for doing state changes on a BO
+% To keep more in line with a standard REST API we also created three endpoints for
+% Read, Update and Delete, which are in fact redirects to the /execute endpoint.
+% • /read
+% • /update
+% • /delete
+% • /upload
+% • /download
+% Because there are various Add BOMs in all Planon BOs, it was decided not to create a /
+% create endpoint to avoid confusion. If creates are allowed for a BOM, these can be found
+% in the list of methods to execute.
+PlanonMC is the internal microservice that exposes Planon functionality through GraphQL calls. It isolates the rest of the system from the Planon REST API, which operates via Business Object Methods (BOMs) and endpoints such as \texttt{/execute}, \texttt{/lookup}, and \texttt{/changeState}. This facade makes it possible to invoke Planon operations using typed GraphQL queries and hides low-level details such as BOM names, request formats, and API keys.  
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/planon-post-rest-postman-definition-example.png}
+    \caption{Planon Postman definition example file structure by methods}
+    \label{fig:planon-post-rest-postman-definition-example}
+\end{figure}
+
+
+\paragraph{\textbf{Reservations}}
+%what api callss did I integrate
+  
+\noindent The reservation domain includes two main Planon BO\cite{planon-business-objects}: \texttt{UsrReservationMeetingRoom} for native reservations and \texttt{UsrReservationImported} for imported reservations. This distinction is essential for synchronization with USI systems, since imported reservations cannot be edited directly in the Planon UI.
+
+\begin{minted}{csharp}
+
+namespace PlanonRequest.Model;
+
+public class PlanonReservationModel
+{
+   //  Identity 
+
+   /// <summary>Primary key. Used in filters for update/delete/BOM operations.</summary>
+   public int Syscode { get; set; }
+
+   /// <summary>
+   /// Optimistic concurrency counter. Planon increments this on every modification.
+   /// MUST be included when sending an update — Planon compares your value against
+   /// the current one. If they don't match, someone else modified the record and
+   /// Planon rejects your update with a 422.
+   /// </summary>
+   public int? SysUpdateCount { get; set; }
+
+   /// <summary>Human-readable reservation number (e.g. "327916.00").</summary>
+   public string? OrderNumber { get; set; }
+
+   //  Editable fields 
+
+   /// <summary>Reservation title.</summary>
+   public string? Description { get; set; }
+
+   /// <summary>
+   /// Both time for editing and for frontend view with timezone
+   /// </summary>
+   public PlanonDateTimeModel BeginDateTime { get; set; } = new();
+   public string BeginDateTimeUser { get; set; } = string.Empty;
+   public PlanonDateTimeModel EndDateTime { get; set; } = new();
+   public string EndDateTimeUser { get; set; } = string.Empty;
+
+   /// <summary>Number of attendees.</summary>
+   public int? PersonCount { get; set; }
+
+   /// <summary>Syscode of the internal requestor (person who requested the booking).</summary>
+   public int? InternalRequestorPersonRef { get; set; }
+
+   /// <summary>Notes / comments.</summary>
+   public string? Comment { get; set; }
+
+   /// <summary> comment string with custom json</summary>
+   public string? CommentString { get; set; }
+
+   /// <summary>Privacy flag — hides details from non-owners in Planon calendars.</summary>
+   public bool IsPrivate { get; set; }
+
+   //  Institution-specific FreeString fields 
+
+   /// <summary>"ID Riservazione USI" — external reservation ID from your university system.</summary>
+   public string? FreeString1 { get; set; }
+
+   /// <summary>"Tipo riservazione" — reservation type (dropdown code value).</summary>
+   public string? FreeString2 { get; set; }
+
+   /// <summary>"prenotazione sovrapposta" — overlapping booking flag (dropdown code value).</summary>
+   public string? FreeString3 { get; set; }
+
+   /// <summary>"Marcatura da importazione" — import marker.</summary>
+   public string? FreeString5 { get; set; }
+
+   /// <summary>"Referente" — contact person / reference name.</summary>
+   public string? FreeString19 { get; set; }
+
+   //  Context (read-only, inherited from ReservationSpaceUnit) 
+
+   /// <summary>Space (room) Syscode.</summary>
+   public int SpaceRef { get; set; }
+
+   /// <summary>Property (building) Syscode.</summary>
+   public int PropertyRef { get; set; }
+
+   /// <summary>Reservation unit Syscode — the bookable unit this reservation belongs to.</summary>
+   public int? ReservationUnitRef { get; set; }
+
+   /// <summary>Syscode of the user who booked this.</summary>
+   public int? BookedBy { get; set; }
+
+   /// <summary>Syscode of the user who created the record.</summary>
+   public int? CreatedByRef { get; set; }
+
+   /// <summary>Standard order template Syscode (inherited from ReservationSpaceUnit).</summary>
+   public int StandardOrderRef { get; set; }
+
+   /// <summary>Order group Syscode (authorization/visibility bucket).</summary>
+   public int? OrderGroupRef { get; set; }
+
+   //  Series awareness 
+
+   /// <summary>
+   /// When non-null, this reservation is part of a recurring series.
+   /// All instances in the series share the same RepeatGroup value.
+   /// Use this to query siblings or to decide whether to show
+   /// "Edit this occurrence" vs "Edit all future occurrences" in the UI.
+   /// </summary>
+   public int? RepeatGroup { get; set; }
+
+   //  Workflow state 
+
+   /// <summary>
+   /// User-defined state Syscode (e.g. Proposal, Accepted, Completed).
+   /// Read-only — state transitions happen via BOMs, not direct updates.
+   /// </summary>
+   public int? RefBOStateUserDefined { get; set; }
+
+   /// <summary>System-level business object state.</summary>
+   public int? BusinessObjectStateRef { get; set; }
+
+   /// <summary>Last modification timestamp from Planon.</summary>
+   public string? SysMutationDateTime { get; set; }
+}
+    
+\end{minted}
+
+
+\paragraph{\textbf{Reservable units}} As it might have camed to the attention, I always refered to the typical university "ClassRooms" as Reservable Units. This is because is how Planon defines a Space that is Reservable, meaning that an Order of type Reservation can be assigned to it.
+The structure has a hirearchy here , where:
+\begin{itemize}
+    \item A Space can have one or more Reservable Spaces
+    \item A Property can have one or more Spaces
+    \item A Ubicazione can have one or more properties
+\end{itemize}
+
+\paragraph{\textbf{GraphQL Operations}}\label{planon-graphql-operations}  
+
+\paragraph{\textit{/graphqlkey --- Queries}}\label{planon-graphqlkey-queries}
+\begin{itemize}
+\tightlist
+\item\texttt{getReservations} --- list reservations (filter by unit, date range, etc.)
+\item \texttt{getReservationById} --- single reservation lookup
+\item \texttt{getReservationsByRepeatGroup} --- all occurrences of a repeating series
+\item \texttt{getPropertiesWithReservationUnitSpaces} --- property/space
+  hierarchy with availability
+\end{itemize}
+
+\paragraph{\textit{/graphqlkey --- Mutations}}\label{planon-graphqlkey-mutations}
+\begin{itemize}
+\tightlist
+\item  \texttt{createReservation} --- create single reservation
+\item  \texttt{createRepeatingReservation} --- create recurring series
+\item  \texttt{updateReservation} --- update single occurrence
+\item  \texttt{updateFutureReservations} --- batch-update future occurrences
+\item  \texttt{deleteReservation} --- delete single occurrence
+\item  \texttt{deleteFutureReservations} --- delete future occurrences
+\item  \texttt{cancelReservation} --- cancel with Planon state transition
+\item  \texttt{cancelImportedReservation} --- cancel an externally-imported reservation
+\item  \texttt{cancelFutureReservations} --- cancel all future occurrences
+\end{itemize}
+
+All mutations return: \texttt{success}, \texttt{reservation}, \texttt{messages} (severity / code / text), \texttt{needsConfirmation}, texttt{pendingConfirmations}, \texttt{failedAtStep}.
+
+
+
+\paragraph{\textbf{Recurring reservations}}
+ % how BomRepeatOrder works.
+
+%  confirm my understanding:
+
+% From your explanation and my testing, it seems recurrence is handled by calling BomRepeatOrder multiple times, each time with a different REPEAT_BEGINDATE, effectively creating each occurrence individually and linking them to the same group.
+
+
+
+% However, I’m trying to reconcile this with the behavior in the UI (Schedule dialog), where users can define recurrence rules such as:
+
+% frequency (daily / weekly / monthly)
+% interval (every X days/weeks)
+% end condition (date or number of occurrences)
+
+% Is there any API or BOM that allows defining recurrence rules (similar to the UI), instead of manually generating all dates?
+% No, we have to call "BomRepeatOrder" API for each day.
+% Or is the expected approach via the API always to:
+% calculate the recurrence dates externally, and
+% call BomRepeatOrder once per occurrence (optionally via batch)?
+% Yes, this is option. In the background it does it but this is not available on the API
+
+Recurring reservations are not defined as a single rule in the Planon API. Instead, the client must generate each occurrence and call \texttt{BomRepeatOrder} for every date, passing \texttt{REPEAT\_BEGINDATE}. For efficiency, occurrences can be created in a batch request. This means recurrence logic (weekly rules, end dates, exceptions) is implemented in the Room Management stack rather than in Planon itself.
+
+\begin{figure} [H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/recurrring-event-creation-example.png}
+    \caption{Batch request example of BomRepeatOrder API call}\label{fig:recurrring-event-creation-example}
+\end{figure}
+
+\begin{minted}{csharp}
+        #region  constant: Planon Reservation Status
+
+    public enum RESERVATION_STATUS : int
+    {
+        OPTION = 1005,
+        COMPLETED = 1008,
+        CANCELLED = 1010,
+        CONFIRMED = 1006,
+        NO_CHECK = 1007,
+    }
+    #endregion
+
+    #region  constant: Planon Standard Order Ref
+
+    public enum STANDARD_ORDER_REF : int
+    {
+        R001 = 123, //Book space
+        R004 = 126, //Reservation meeting room (needs subtypes or confirmation)
+
+    }
+    #endregion
+
+    #region  constant: Planon Order Group Ref
+    public enum ORDER_GROUP_REF : int
+    {
+        R10040 = 134 // 100.40 - Riservazioni spazi
+    }
+    #endregion
+
+
+    #region  constant: Planon Department Ref
+    public enum DEPARTMENT_REF : int
+    {
+        USI = 80,
+        SUPSI = 76
+    }
+    #endregion
+\end{minted}
