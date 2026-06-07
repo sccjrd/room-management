@@ -9,7 +9,7 @@ The following Figure \ref{fig:room-management-structure-diagram} shows a diagram
 
 
 \paragraph{\textbf{Custom Data}}\label{custom-data}
-as mentioned before is another problem in Planon, as does not provide a complete domain model for the USI workflow. The solution has been to create it , with the service using a custom data fields to store application-specific metadata (for example requester identity or course details) directly on reservations. This keeps Planon as the source of truth while allowing the UI to present the domain in USI terms.
+as mentioned before is another problem in Planon, as does not provide a complete domain model for the USI workflow. The solution has been to create it , with the service using a custom data model to store application-specific metadata (for example requester identity or course details) directly on reservations. This keeps Planon as the source of truth while allowing the UI to present the domain in USI terms.
 
 To insert it, an unused field of the Planon Reservation DTO ("surely existing for this cases") has been used, as I was told by Planon developers themself. I've converted it as a string and, by maintaining a JSON structure so that then can be rebuilt, if Planon returns that filed as Null or with a different structure, it means that is and old created reservation or created through the Planon GUI.
 \begin{minted}{csharp}

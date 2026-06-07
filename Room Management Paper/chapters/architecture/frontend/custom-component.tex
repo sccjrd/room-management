@@ -2,9 +2,11 @@ Because the MUI Scheduler component was not yet stable at the time of developmen
 \begin{figure}[H]
     \centering
     \includegraphics[width=1\linewidth]{images/resource-day-view-custom.png}
-    \caption{Custom component built on for of MUI}\label{fig:resource-day-view-custom}
+    \caption{Custom component built in MUI stack}\label{fig:resource-day-view-custom}
 \end{figure}
 As features, I've implemented:
-the \texttt{LazyLoading}, when a new column is being selected (so calls starts), a gray wave effect appears till the data is returned, the possibility to pass an Hex colour, that then will create all the custom fades of that colour. A Regex checks if it is a valid colour, otherwise defaults to blue, the default from MUI. As the whole columns have a \texttt{min-width}, that can be passed also as a \texttt{prop}, the area can be scrolled, with the time-line always on top. The columns of interest can be pinned in order to compare with other classrooms.
+The \texttt{LazyLoading}, when a new column is being selected (so calls starts), a gray wave effect appears till the data is returned, the possibility to pass an Hex colour, that then will create all the custom fades of that colour. A RegEx checks if it is a valid colour, otherwise defaults to blue, the default from MUI. As the whole columns have a \texttt{min-width}, that can be passed also as a \texttt{prop}, the area can be scrolled, with the time-line always on top. The columns of interest can be pinned in order to compare with other classrooms. The time gap also can be decided, with a value going from 1 to 60, representing how frequent you want the time.
+In order to be used, it has been release as an inside \texttt{npm} package
 
 This layout matches the mental model of room planners and provides a faster way to scan availability, create reservations, and inspect details than the standard Planon UI.
+
