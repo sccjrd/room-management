@@ -1,0 +1,14 @@
+\paragraph{\textbf{Planon}}is powerful but generic. It exposes many modules and workflows that are not relevant for classroom scheduling, which makes the reservation flow slower and harder to learn. In the cloud version, customization is limited, especially for custom fields and UI changes, so it is difficult to tailor the interface to USI-specific policies (courses, academic units, reservation types). As a result, simple tasks require navigating multiple screens and terminology that is not aligned with the university context.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.90\linewidth]{images/planon-graphical-planner.png}
+    \caption{Planon Graphical Planner view for the East Campus Reservable Spaces}\label{fig:planon-graphical-planner}
+\end{figure}
+Another important downside is the cost. Having it moved to an cloud service, each user who needs to use Planon needs to be assigned a personal license, which of course is not free. Furthermore the REST APIs now have to be paid by use per MB, but at least we are able to control it, by just having one user and save inside who did what (see \texttt{Custom Data} at Section \ref{custom-data}).  
+
+\paragraph{\textbf{Gestione Aule}}on the other hand, is a system built in 2009, with the technology and requirements of the time. It matches the domain better but has become technically outdated. The UI is not responsive, the interaction model is slow, and the user experience does not scale to current expectations. The system also lacks modern integration patterns and makes it hard to evolve features such as recurring reservations, advanced permissions, and richer metadata.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.90\linewidth]{images/gestione-aule.png}
+    \caption{Gestione Aule view for the Red Building rooms}\label{fig:gestione-aule}
+\end{figure}

@@ -1,0 +1,1472 @@
+<mxfile host="app.diagrams.net" pages="8">
+  <diagram name="requirement-analysis" id="A5RTyuyT6na7FHzE7NFr">
+    <mxGraphModel dx="2717" dy="1079" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object placeholders="1" c4Name="Staff Member&#xa;" c4Type="Person" c4Description="University staff who manages room reservations and schedules" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-1">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-840" y="550" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Administrator" c4Type="Person" c4Description="Manages authorisations, room catalog and time-slot configurations" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-2">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6d8764;strokeColor=#3A5431;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="180" width="200" x="-840" y="330" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management" c4Type="Software System" c4Description="New system for booking, managing and administrating rooms at USI" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-3">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-520" y="500" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Planon" c4Type="External Software System" c4Description="Source of truth for reservations" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-4">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=50;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-520" y="260" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Views and manages &#xa;rooms reservations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-5">
+          <mxCell edge="1" parent="1" source="CNH9zP-LrzbfQCAQmnpQ-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="CNH9zP-LrzbfQCAQmnpQ-3">
+            <mxGeometry relative="1" width="240" x="-0.0028" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="-575" y="670" />
+                <mxPoint x="-575" y="580" />
+              </Array>
+              <mxPoint x="-500" y="610" as="sourcePoint" />
+              <mxPoint x="-260" y="610" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Administers rooms,&#xa;authorisations &#xa;and time slots" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-6">
+          <mxCell edge="1" parent="1" source="CNH9zP-LrzbfQCAQmnpQ-2" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="CNH9zP-LrzbfQCAQmnpQ-3">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="-575" y="450" />
+                <mxPoint x="-575" y="540" />
+              </Array>
+              <mxPoint x="-500" y="610" as="sourcePoint" />
+              <mxPoint x="-260" y="610" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST API" c4Description="Gets reservations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-7">
+          <mxCell edge="1" parent="1" source="CNH9zP-LrzbfQCAQmnpQ-4" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.289;exitY=1.003;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.291;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="CNH9zP-LrzbfQCAQmnpQ-3">
+            <mxGeometry relative="1" width="240" x="0.0015" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-720" y="550" as="sourcePoint" />
+              <mxPoint x="-480" y="550" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST API" c4Description="Updates reservation(s)" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-8">
+          <mxCell edge="1" parent="1" source="CNH9zP-LrzbfQCAQmnpQ-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="CNH9zP-LrzbfQCAQmnpQ-4">
+            <mxGeometry relative="1" width="240" x="0.0015" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-460" y="390" as="sourcePoint" />
+              <mxPoint x="-459" y="570" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Inside Microservices" c4Type="Microservice" c4Technology="Teaching, Profiling, EMail..." c4Description="Relations with Inside Microservices" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-9">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-520" y="710" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="Request calls" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="CNH9zP-LrzbfQCAQmnpQ-10">
+          <mxCell edge="1" parent="1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;dashed=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="CNH9zP-LrzbfQCAQmnpQ-3">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="-330" y="660" />
+                <mxPoint x="-460" y="660" />
+              </Array>
+              <mxPoint x="-330" y="710" as="sourcePoint" />
+              <mxPoint x="-459.97777777777776" y="610" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="glQdmG-a7vS9XO5ScA-D" name="campus-structure">
+    <mxGraphModel dx="336" dy="698" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object placeholders="1" c4Name="Campus" c4Type="ContainerScopeBoundary" c4Application="BusinessObject" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="84O2-KD3P2SBIWk9Itzn-1">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=#6d8764;strokeColor=#3A5431;fontColor=#ffffff;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];gradientDirection=north;fillStyle=solid;" vertex="1">
+            <mxGeometry height="250" width="360" x="120" y="510" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Property" c4Type="ContainerScopeBoundary" c4Application="BusinessObject" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="84O2-KD3P2SBIWk9Itzn-2">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=#647687;strokeColor=#314354;fontColor=#ffffff;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fillStyle=solid;" vertex="1">
+            <mxGeometry height="190" width="300" x="170" y="520" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Space" c4Type="ContainerScopeBoundary" c4Application="BusinessObject" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="84O2-KD3P2SBIWk9Itzn-3">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fillStyle=solid;" vertex="1">
+            <mxGeometry height="130" width="240" x="220" y="530" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="ReservationSpaceUnit" c4Type="SystemScopeBoundary" c4Application="BusinessObject" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="84O2-KD3P2SBIWk9Itzn-4">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fillStyle=solid;" vertex="1">
+            <mxGeometry height="70" width="190" x="260" y="540" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="USCVpZ9kwGvZEmoA5icH" name="architecture-structure">
+    <mxGraphModel dx="564" dy="1032" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object placeholders="1" c4Name="Room Management Web" c4Type="Frontend" c4Technology="React 19, Javascript, MUI" c4Description="Reservation CRUD, Authorizations, Rooms, TimeSlots" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="EmFPqs1BvpW8NMW9zJDm-4">
+          <mxCell parent="1" style="shape=mxgraph.c4.webBrowserContainer2;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;strokeColor=#118ACD;fillColor=#23A2D9;strokeColor=#118ACD;strokeColor2=#0E7DAD;fontSize=12;fontColor=#ffffff;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="160" width="240" x="559.89" y="310" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management MC" c4Type="Backend" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="reservatioon operations, &#xa;authorizations, &#xa;rooms, time-slot " label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="EmFPqs1BvpW8NMW9zJDm-5">
+          <mxCell parent="1" style="shape=hexagon;size=40;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=13;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="170" width="200" x="199.89" y="300" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Planon MC" c4Type="Facade" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="translate GraphQL request &#xa;into Planon REST API calls" label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="EmFPqs1BvpW8NMW9zJDm-7">
+          <mxCell parent="1" style="shape=hexagon;size=30;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#1A87BF;fontSize=13;fontColor=#ffffff;align=center;strokeColor=#006EAF;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="170" width="200" x="599.89" y="550" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="uv7FBc9DB95OQfkpjC8y-2" edge="1" parent="1" source="xyKQ1OWuk5QxPuicdQPb-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="EmFPqs1BvpW8NMW9zJDm-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Planon" c4Type="External Software System" c4Description="Source of truth for reservations" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="xyKQ1OWuk5QxPuicdQPb-1">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=15;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="579.89" y="810" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST API" c4Description="Makes API calls" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="2rcRJHNRDSsYIxfxI-Wc-4">
+          <mxCell edge="1" parent="1" source="EmFPqs1BvpW8NMW9zJDm-7" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="xyKQ1OWuk5QxPuicdQPb-1">
+            <mxGeometry relative="1" width="240" x="0.3333" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="609.89" y="40" as="sourcePoint" />
+              <mxPoint x="849.89" y="40" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="PlanonRequest calls &#xa;via graphqlKey &#xa;exposed calls" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="2rcRJHNRDSsYIxfxI-Wc-6">
+          <mxCell edge="1" parent="1" source="EmFPqs1BvpW8NMW9zJDm-5" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;" target="EmFPqs1BvpW8NMW9zJDm-7">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="499.89" y="630" as="sourcePoint" />
+              <mxPoint x="739.89" y="630" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Staff Member&#xa;" c4Type="Person" c4Description="University staff who manages room reservations and schedules" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-1">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="209.89" y="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Administrator" c4Type="Person" c4Description="Manages authorisations, room catalog and time-slot configurations" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-2">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6d8764;strokeColor=#3A5431;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="180" width="200" x="579.89" y="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Views and manages &#xa;rooms reservations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-3">
+          <mxCell edge="1" parent="1" source="McxaU9TJ4fjNZnkQiOqJ-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="EmFPqs1BvpW8NMW9zJDm-4">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="599.89" y="100" as="sourcePoint" />
+              <mxPoint x="579.89" y="70" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Administers rooms,&#xa;authorisations &#xa;and time slots" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-4">
+          <mxCell edge="1" parent="1" source="McxaU9TJ4fjNZnkQiOqJ-2" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="EmFPqs1BvpW8NMW9zJDm-4">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="679.89" y="320" />
+                <mxPoint x="679.89" y="320" />
+              </Array>
+              <mxPoint x="699.89" y="219.9999999999999" as="sourcePoint" />
+              <mxPoint x="519.89" y="310" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="Sends GraphQL queries &#xa;and mutations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-7">
+          <mxCell edge="1" parent="1" source="EmFPqs1BvpW8NMW9zJDm-4" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;" target="EmFPqs1BvpW8NMW9zJDm-5">
+            <mxGeometry relative="1" width="240" x="0.3333" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="469.89" y="640" as="sourcePoint" />
+              <mxPoint x="709.89" y="640" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management" c4Type="Database" c4Technology="MS SQL Server" c4Description="TimeSlots, ReservationType, ManagementUnitTimeSlot, &#xa;ActiveRooms" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-8">
+          <mxCell parent="1" style="shape=cylinder3;size=9.304347826087223;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="120" width="240" x="179.89" y="580" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="DbContext" c4Description="calls to database" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-11">
+          <mxCell edge="1" parent="1" source="EmFPqs1BvpW8NMW9zJDm-5" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="McxaU9TJ4fjNZnkQiOqJ-8">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="344.89" y="590" as="sourcePoint" />
+              <mxPoint x="584.89" y="590" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management System" c4Type="SystemScopeBoundary" c4Application="Software System" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-12">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="490" width="660" x="159.89" y="270" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Inside Microservices" c4Type="Microservice" c4Technology="Teaching, Profiling, EMail..." c4Description="Relations with Inside Microservices" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="uv7FBc9DB95OQfkpjC8y-1">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="189.89" y="810" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="Request calls to other Microservices" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="uv7FBc9DB95OQfkpjC8y-3">
+          <mxCell edge="1" parent="1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="uv7FBc9DB95OQfkpjC8y-1">
+            <mxGeometry relative="1" width="240" x="0.6216" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="140" y="390" />
+                <mxPoint x="140" y="780" />
+                <mxPoint x="360" y="780" />
+              </Array>
+              <mxPoint x="199.89" y="390" as="sourcePoint" />
+              <mxPoint x="139.89" y="890" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="V1QLA0CE8SgADIkMME92" name="microservice-architecture">
+    <mxGraphModel dx="1089" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object placeholders="1" c4Name="TeachingMC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI teaching &#xa;microservice handles &#xa;all academic data" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="n_DmJ6d9Ed9qxNyoMixJ-1">
+          <mxCell parent="1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="50" y="90" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management MC" c4Type="Backend" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="reservatioon operations, &#xa;authorizations, &#xa;rooms, time-slot " label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-1">
+          <mxCell parent="1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=light-dark(#4084ba, #1d8ab9);fontSize=13;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="170" width="200" x="160" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Planon MC" c4Type="Facade" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="Translate GraphQL request &#xa;into Planon REST API calls" label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-2">
+          <mxCell parent="1" style="shape=hexagon;size=30;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#1A87BF;fontSize=13;fontColor=#ffffff;align=center;strokeColor=#006EAF;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="170" width="200" x="380" y="610" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="ProfilingMC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI profiling &#xa;microservice that handles &#xa;user powers, roles and groups. " label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-6">
+          <mxCell parent="1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="310" y="90" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="EmailMC" c4Type="Backend" c4Technology="C#, .NET 6, graphql-dotnet" c4Description="Internal USI email microservice that interacts with azure" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-7">
+          <mxCell parent="1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="80" y="610" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management API" c4Type="ContainerScopeBoundary" c4Application="Container" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-11">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="750" width="800" x="40" y="80" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="SeedsMC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI seeds &#xa;microservice that handles &#xa;persons and org-unit master data " label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-12">
+          <mxCell parent="1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="600" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="ProfilingRequest" c4Description="Gets/Assign powers, &#xa;groups, roles" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-14">
+          <mxCell edge="1" parent="1" source="yevGQcsjdd5WhiGEz_0z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="yevGQcsjdd5WhiGEz_0z-6">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="580" y="320" as="sourcePoint" />
+              <mxPoint x="790" y="340" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="PlanonRequest" c4Description="Delegates Planon &#xa;Operations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-15">
+          <mxCell edge="1" parent="1" source="yevGQcsjdd5WhiGEz_0z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="yevGQcsjdd5WhiGEz_0z-2">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="580" y="260" as="sourcePoint" />
+              <mxPoint x="790" y="280" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="TeachingRequest" c4Description="Gets courses, &#xa;management units, &#xa;academic years" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-16">
+          <mxCell edge="1" parent="1" source="yevGQcsjdd5WhiGEz_0z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="n_DmJ6d9Ed9qxNyoMixJ-1">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="590" y="220" as="sourcePoint" />
+              <mxPoint x="800" y="240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="EmailRequest" c4Description="Sends Email about reservation &#xa;created/changed" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-17">
+          <mxCell edge="1" parent="1" source="yevGQcsjdd5WhiGEz_0z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="yevGQcsjdd5WhiGEz_0z-7">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="590" y="540" as="sourcePoint" />
+              <mxPoint x="160" y="610" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="SeedsRequest" c4Description="Reads Person&#xa;OrgUnit data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-18">
+          <mxCell edge="1" parent="1" source="yevGQcsjdd5WhiGEz_0z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="yevGQcsjdd5WhiGEz_0z-12">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="580" y="380" as="sourcePoint" />
+              <mxPoint x="790" y="400" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="   Shibboleth &#xa;Authenticated &#xa;User" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-21">
+          <mxCell edge="1" parent="1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="yevGQcsjdd5WhiGEz_0z-1">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="40" y="445" />
+              </Array>
+              <mxPoint x="40" y="440" as="sourcePoint" />
+              <mxPoint x="150" y="440" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="SettingsMC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI settings &#xa;microservice for&#xa;application configuration" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-22">
+          <mxCell parent="1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="600" y="100" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="SettingsRequest" c4Description="Reads app settings" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="yevGQcsjdd5WhiGEz_0z-23">
+          <mxCell edge="1" parent="1" source="yevGQcsjdd5WhiGEz_0z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="yevGQcsjdd5WhiGEz_0z-22">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="280" y="550" as="sourcePoint" />
+              <mxPoint x="520" y="550" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="minimal-microservice-architecture-diagram" id="EPl5JE6mLicgWP26QEUP">
+    <mxGraphModel dx="2054" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="lYOz94Fxmeqt_zWeIuHa-0" />
+        <mxCell id="lYOz94Fxmeqt_zWeIuHa-1" parent="lYOz94Fxmeqt_zWeIuHa-0" />
+        <object placeholders="1" c4Name="Teaching MC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI teaching &#xa;microservice handles &#xa;all academic data" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-2">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="490" y="700" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="RoomManagement Service" c4Type="Backend" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="reservatioon operations, &#xa;authorizations, &#xa;rooms, time-slot " label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-3">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=light-dark(#4084ba, #1d8ab9);fontSize=13;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=26;" vertex="1">
+            <mxGeometry height="170" width="200" x="150" y="440" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Planon MC" c4Type="Facade" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="Translate GraphQL request &#xa;into Planon REST API calls" label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-4">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="shape=hexagon;size=30;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#1A87BF;fontSize=13;fontColor=#ffffff;align=center;strokeColor=#006EAF;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="170" width="200" x="490" y="340" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Profiling MC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI profiling &#xa;microservice that handles &#xa;user powers, roles and groups. " label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-5">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="490" y="160" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="RoomManagementAPI" c4Type="ContainerScopeBoundary" c4Application="RoomManagementMC" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-7">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="730" width="660" x="40" y="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Seeds MC" c4Type="Backend" c4Technology="C#, .NET 8, graphql-dotnet" c4Description="Internal USI seeds &#xa;microservice that handles &#xa;persons and org-unit master data " label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-8">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="shape=hexagon;size=20;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;arcSize=19;" vertex="1">
+            <mxGeometry height="170" width="200" x="490" y="520" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="ProfilingRequest" c4Description="Gets/Assign powers, &#xa;groups, roles" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-9">
+          <mxCell edge="1" parent="lYOz94Fxmeqt_zWeIuHa-1" source="lYOz94Fxmeqt_zWeIuHa-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="lYOz94Fxmeqt_zWeIuHa-5">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="580" y="320" as="sourcePoint" />
+              <mxPoint x="790" y="340" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="PlanonRequest" c4Description="Delegates Planon &#xa;Operations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-10">
+          <mxCell edge="1" parent="lYOz94Fxmeqt_zWeIuHa-1" source="lYOz94Fxmeqt_zWeIuHa-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="lYOz94Fxmeqt_zWeIuHa-4">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="580" y="260" as="sourcePoint" />
+              <mxPoint x="790" y="280" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="TeachingRequest" c4Description="Gets courses, &#xa;management units, &#xa;academic years" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-11">
+          <mxCell edge="1" parent="lYOz94Fxmeqt_zWeIuHa-1" source="lYOz94Fxmeqt_zWeIuHa-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;" target="lYOz94Fxmeqt_zWeIuHa-2">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="590" y="220" as="sourcePoint" />
+              <mxPoint x="800" y="240" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="SeedsRequest" c4Description="Reads Person&#xa;OrgUnit data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-13">
+          <mxCell edge="1" parent="lYOz94Fxmeqt_zWeIuHa-1" source="lYOz94Fxmeqt_zWeIuHa-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="lYOz94Fxmeqt_zWeIuHa-8">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="580" y="380" as="sourcePoint" />
+              <mxPoint x="790" y="400" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="   Shibboleth &#xa;Authenticated &#xa;User" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="lYOz94Fxmeqt_zWeIuHa-14">
+          <mxCell edge="1" parent="lYOz94Fxmeqt_zWeIuHa-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;" target="lYOz94Fxmeqt_zWeIuHa-3">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="30" y="520" as="sourcePoint" />
+              <mxPoint x="150" y="440" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Room Management" c4Type="Database" c4Technology="MS SQL Server" c4Description="TimeSlots, ReservationType, ManagementUnitTimeSlot, &#xa;ActiveRooms" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="bvBx8_AjzK_MR7UjL_Af-0">
+          <mxCell parent="lYOz94Fxmeqt_zWeIuHa-1" style="shape=cylinder3;size=9.304347826087223;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="120" width="240" x="120" y="700" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="DbContext" c4Description="calls to database" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="bvBx8_AjzK_MR7UjL_Af-1">
+          <mxCell edge="1" parent="lYOz94Fxmeqt_zWeIuHa-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="bvBx8_AjzK_MR7UjL_Af-0">
+            <mxGeometry relative="1" width="240" x="-0.0009" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="240" y="620" as="sourcePoint" />
+              <mxPoint x="525" y="700" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="1ns_5kVTECgeY5B8nAB3" name="planon-graphql-calls">
+    <mxGraphModel dx="4273" dy="1978" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object placeholders="1" c4Name="createReservation" c4Type="output" c4Technology="CreateReservationResponse" c4Description="create a reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="1VwhGR3enfBAiGKV2Nra-3">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-550" y="1450" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="cancelReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="1VwhGR3enfBAiGKV2Nra-4">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];gradientColor=none;" vertex="1">
+            <mxGeometry height="120" width="240" x="-550" y="1710" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="updateFutureReservations" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="If a reservation is repeating, update all of them" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="1VwhGR3enfBAiGKV2Nra-5">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#4084BA;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-300" y="1580" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="updateReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="update a single reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="1VwhGR3enfBAiGKV2Nra-6">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-550" y="1580" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="MutationKey&#xa;" c4Type="ContainerScopeBoundary" c4Application="GraphQLKey" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="1VwhGR3enfBAiGKV2Nra-7">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="570" width="510" x="-560" y="1440" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="createRepeatingReservation" c4Type="output" c4Technology="CreateReservationResponse" c4Description="create a reservation with a recurrence rule and group" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="o4_VPw5A1pR2EgMBBb45-1">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-300" y="1450" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="cancelImportedReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel a reservation of type imported" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="o4_VPw5A1pR2EgMBBb45-4">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];gradientColor=none;" vertex="1">
+            <mxGeometry height="120" width="240" x="-550" y="1840" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="cancelFutureReservations" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel a reservation and it&#39;s recurrences" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="o4_VPw5A1pR2EgMBBb45-5">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#4084BA;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-300" y="1710" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="YXRipoVXcf-5MsKeiMFe-22" edge="1" parent="1" source="1VwhGR3enfBAiGKV2Nra-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="1VwhGR3enfBAiGKV2Nra-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="getReservartionById" c4Type="output" c4Technology="PlanonReservationModel" c4Description="Get full reservation details by Id (Syscode)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-23">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-550" y="1260" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="getPropertiesWith&#xa;ReservationUnitSpaces" c4Type="output" c4Technology="PropertyGroupModel" c4Description="Gets property/space hierarchy with availability" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-24">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-550" y="1130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="getReservations" c4Type="output" c4Technology="[PlanonReservatinModel]" c4Description="Gets a list of Reservations given the date and the reservation unit ids" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-25">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-300" y="1130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="getReservartionBy&#xa;RepeatGroup" c4Type="output" c4Technology="[PlanonReservationModel]" c4Description="Get recurrent reservations united (RepeatGroup)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-26">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-300" y="1260" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="QueryKey" c4Type="ContainerScopeBoundary" c4Application="GraphQLKey" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-27">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="310" width="510" x="-560" y="1120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Planon" c4Type="External Software System" c4Description="Source of truth for reservations" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-28">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=19;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-820" y="2080" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST / PLANONKEY header" c4Description="REST API calls for Planon BO:&#xa;Reservation&#xa;ReservationSpaceUnit&#xa;UsrReservationImported&#xa;UrsReservationMeetingRoom" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-29">
+          <mxCell edge="1" parent="1" source="YXRipoVXcf-5MsKeiMFe-32" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;" target="YXRipoVXcf-5MsKeiMFe-28">
+            <mxGeometry relative="1" width="240" x="-0.1667" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-90" y="1441" as="sourcePoint" />
+              <mxPoint x="40" y="1439.5" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PlanonAPI" c4Type="ContainerScopeBoundary" c4Application="PlanonMC" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-30">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="970" width="800" x="-830" y="1100" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PlanonRequest" c4Type="Component" c4Technology="C#" c4Description="Exposes the GraphQLKey calls so that other microservices can use them" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-31">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-820" y="1200" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PlanonService" c4Type="Component" c4Technology="C#" c4Description="Core facade- transaltes grapQL request into PlanonRest calls handling auth" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-32">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1ba1e2;align=center;arcSize=6;strokeColor=#006EAF;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="120" width="240" x="-820" y="1720" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="GraphQL Schema" c4Type="SystemScopeBoundary" c4Application="GraphQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-35">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="950" width="530" x="-570" y="1110" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="YXRipoVXcf-5MsKeiMFe-36">
+          <mxCell edge="1" parent="1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" target="YXRipoVXcf-5MsKeiMFe-32">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="-570" y="1530" as="sourcePoint" />
+              <mxPoint x="-190" y="1810" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="YXRipoVXcf-5MsKeiMFe-37">
+          <mxCell edge="1" parent="1" source="YXRipoVXcf-5MsKeiMFe-31" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;edgeStyle=orthogonalEdgeStyle;startArrow=blockThin;startFill=1;curved=0;">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="-700" y="1390" />
+              </Array>
+              <mxPoint x="-750" y="1400" as="sourcePoint" />
+              <mxPoint x="-570" y="1390" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Methods called from other microservices" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="YXRipoVXcf-5MsKeiMFe-40">
+          <mxCell edge="1" parent="1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="YXRipoVXcf-5MsKeiMFe-31">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="-700" y="1100" />
+              </Array>
+              <mxPoint x="-700" y="1090" as="sourcePoint" />
+              <mxPoint x="-80" y="1670" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="horizontal-planon-graphql-calls" id="p_EdtfWq_2vLAYLqbY87">
+    <mxGraphModel dx="3266" dy="1396" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="oGGPfK6J19VFyIPMSz8Z-0" />
+        <mxCell id="oGGPfK6J19VFyIPMSz8Z-1" parent="oGGPfK6J19VFyIPMSz8Z-0" />
+        <object placeholders="1" c4Name="createReservation" c4Type="output" c4Technology="CreateReservationResponse" c4Description="create a reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-2">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="50" y="480" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="cancelReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-3">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];gradientColor=none;" vertex="1">
+            <mxGeometry height="120" width="240" x="560" y="610" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="updateFutureReservations" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="If a reservation is repeating, update all of them" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-4">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#4084BA;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="300" y="610" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="updateReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="update a single reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-5">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="50" y="610" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="MutationKey&#xa;" c4Type="ContainerScopeBoundary" c4Application="GraphQLKey" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-6">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="310" width="770" x="40" y="470" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="createRepeatingReservation" c4Type="output" c4Technology="CreateReservationResponse" c4Description="create a reservation with a recurrence rule and group" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-7">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="300" y="480" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="cancelFutureReservations" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel a reservation and it&#39;s recurrences" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-9">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#4084BA;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="560" y="480" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="oGGPfK6J19VFyIPMSz8Z-10" edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" source="oGGPfK6J19VFyIPMSz8Z-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="oGGPfK6J19VFyIPMSz8Z-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="getReservartionById" c4Type="output" c4Technology="PlanonReservationModel" c4Description="Get full reservation details by Id (Syscode)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-11">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="560" y="330" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="getPropertiesWith&#xa;ReservationUnitSpaces" c4Type="output" c4Technology="PropertyGroupModel" c4Description="Gets property/space hierarchy with availability" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-12">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="50" y="200" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="getReservations" c4Type="output" c4Technology="[PlanonReservatinModel]" c4Description="Gets a list of Reservations given the date and the reservation unit ids" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-13">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="300" y="200" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="getReservartionBy&#xa;RepeatGroup" c4Type="output" c4Technology="[PlanonReservationModel]" c4Description="Get recurrent reservations united (RepeatGroup)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-14">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="560" y="200" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="QueryKey" c4Type="ContainerScopeBoundary" c4Application="GraphQLKey" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-15">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="270" width="770" x="40" y="190" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST / PLANONKEY header" c4Description="REST API calls for Planon BO:&#xa;Reservation&#xa;ReservationSpaceUnit&#xa;UsrReservationImported&#xa;UrsReservationMeetingRoom" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-17">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;labelBorderColor=none;textShadow=0;">
+            <mxGeometry relative="1" width="240" x="-0.013" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="540" y="900" as="sourcePoint" />
+              <mxPoint x="840" y="900" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PlanonAPI" c4Type="ContainerScopeBoundary" c4Application="PlanonMC" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-18">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="1000" width="810" x="20" y="10" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PlanonRequest" c4Type="Component" c4Technology="C#" c4Description="Exposes the GraphQLKey calls so that other microservices can use them" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-19">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="300" y="20" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PlanonService" c4Type="Component" c4Technology="C#" c4Description="Core facade- transaltes grapQL request into PlanonRest calls handling auth" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-20">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1ba1e2;align=center;arcSize=6;strokeColor=#006EAF;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="120" width="240" x="300" y="880" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="GraphQL Schema" c4Type="SystemScopeBoundary" c4Application="GraphQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-21">
+          <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="650" width="790" x="30" y="180" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="oGGPfK6J19VFyIPMSz8Z-22">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;startArrow=blockThin;startFill=1;">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="440" y="830" as="sourcePoint" />
+              <mxPoint x="440" y="880" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Methods called &#xa;from other microservices" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-24">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+            <mxGeometry relative="1" width="240" x="0.1366" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="10" y="60" as="sourcePoint" />
+              <mxPoint x="300" y="60" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="md1j6mlk376YCjWivEM1-0">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;startArrow=none;startFill=0;">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="440" y="140" as="sourcePoint" />
+              <mxPoint x="440" y="180" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="k3qnh-YciNSnohO7RZec-0">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;startArrow=blockThin;startFill=1;">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="400" y="140" as="sourcePoint" />
+              <mxPoint x="400" y="180" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" id="k3qnh-YciNSnohO7RZec-1">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="400" y="830" as="sourcePoint" />
+              <mxPoint x="400" y="880" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="JSON" c4Description="BO from Planon" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="k3qnh-YciNSnohO7RZec-2">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;labelBorderColor=none;textShadow=0;startArrow=blockThin;startFill=1;">
+            <mxGeometry relative="1" width="240" x="-0.013" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="540" y="970" as="sourcePoint" />
+              <mxPoint x="840" y="970" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="PlanonModel" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="k3qnh-YciNSnohO7RZec-3">
+          <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=blockThin;startFill=1;">
+            <mxGeometry relative="1" width="240" x="0.0345" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="10" y="110" as="sourcePoint" />
+              <mxPoint x="300" y="110" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="room-management-graphql-calls" id="AKiHzdm6KRWrqC4RG-0I">
+    <mxGraphModel dx="2918" dy="4068" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="U1l074kegOmbQV9BW_uH-0" />
+        <mxCell id="U1l074kegOmbQV9BW_uH-1" parent="U1l074kegOmbQV9BW_uH-0" />
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-186" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="AcademicYearModel" vertex="1">
+          <mxGeometry height="54" width="202" x="280" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-187" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="DateTime" vertex="1">
+          <mxGeometry height="54" width="129" x="1559" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-188" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Long" vertex="1">
+          <mxGeometry height="54" width="93" x="3471" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-189" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="SemesterModel" vertex="1">
+          <mxGeometry height="54" width="169" x="20" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-190" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="StudyProgrammeModel" vertex="1">
+          <mxGeometry height="54" width="223" x="239" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-191" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="AuthenticatedUser" vertex="1">
+          <mxGeometry height="54" width="194" x="721" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-192" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="GroupModel" vertex="1">
+          <mxGeometry height="54" width="146" x="818" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-193" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="GroupRoleModel" vertex="1">
+          <mxGeometry height="54" width="176" x="591" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-194" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PersonModelGraphType" vertex="1">
+          <mxGeometry height="54" width="225" x="2020" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-195" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PowerModel" vertex="1">
+          <mxGeometry height="54" width="146" x="2599" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-196" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="AuthorisationsModel" vertex="1">
+          <mxGeometry height="54" width="205" x="2373" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-197" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PersonGroupRoleModel" vertex="1">
+          <mxGeometry height="54" width="223" x="2296" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-198" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="RoleModel" vertex="1">
+          <mxGeometry height="54" width="133" x="2905" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-199" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="BuildingModel" vertex="1">
+          <mxGeometry height="54" width="160" x="5020" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-200" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ReservableUnitModel" vertex="1">
+          <mxGeometry height="54" width="210" x="4995" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-201" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="CampusModel" vertex="1">
+          <mxGeometry height="54" width="158" x="4979" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-202" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="CourseModel" vertex="1">
+          <mxGeometry height="54" width="151" x="1265" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-203" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="string" vertex="1">
+          <mxGeometry height="54" width="100" x="821" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-204" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="CourseStaffModel" vertex="1">
+          <mxGeometry height="54" width="185" x="1176" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-205" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ManagementUnitModel" vertex="1">
+          <mxGeometry height="54" width="223" x="1532" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-206" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="CreateReservationResponse" vertex="1">
+          <mxGeometry height="54" width="257" x="5973" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-207" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="CreateReservationMessage" vertex="1">
+          <mxGeometry height="54" width="250" x="6254" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-208" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PlanonConfirmationCode" vertex="1">
+          <mxGeometry height="54" width="237" x="6460" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-209" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PlanonReservationModel" vertex="1">
+          <mxGeometry height="54" width="234" x="6841" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-210" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ClassificationModel" vertex="1">
+          <mxGeometry height="54" width="198" x="971" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-211" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ManagementUnitTimeSlot" vertex="1">
+          <mxGeometry height="54" width="243" x="3267" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-212" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="TimeSlot" vertex="1">
+          <mxGeometry height="54" width="123" x="6860" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-213" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Mutation" vertex="1">
+          <mxGeometry height="54" width="123" x="6538.5" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-214" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ReservationOperationResponse" vertex="1">
+          <mxGeometry height="54" width="280" x="6460" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-215" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="OrganisationalUnitModel" vertex="1">
+          <mxGeometry height="54" width="235" x="3491" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-216" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="OrganisationalUnitTypeModel" vertex="1">
+          <mxGeometry height="54" width="268" x="4116" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-217" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="EmailModel" vertex="1">
+          <mxGeometry height="54" width="142" x="1924" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-218" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PhotoUrlModelGraphType" vertex="1">
+          <mxGeometry height="54" width="240" x="2116" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-219" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="PlanonDateTimeModel" vertex="1">
+          <mxGeometry height="54" width="219" x="6848" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-220" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Query" vertex="1">
+          <mxGeometry height="54" width="102" x="3775" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-221" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ReservationModel" vertex="1">
+          <mxGeometry height="54" width="186" x="4235" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-222" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ReservationType" vertex="1">
+          <mxGeometry height="54" width="176" x="4753" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-223" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="RoomTreeModel" vertex="1">
+          <mxGeometry height="54" width="173" x="4972" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-224" parent="U1l074kegOmbQV9BW_uH-1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="DateOnly" vertex="1">
+          <mxGeometry height="54" width="125" x="4434" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-226" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-186" style="curved=1;startArrow=none;endArrow=block;exitX=0.13;exitY=1;entryX=0;entryY=0.45;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-187" value="endDate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="206" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-227" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-186" style="curved=1;startArrow=none;endArrow=block;exitX=0.41;exitY=1;entryX=0;entryY=0.44;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-187" value="startDate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="339" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-228" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-186" style="curved=1;startArrow=none;endArrow=block;exitX=0.54;exitY=1;entryX=0;entryY=0.48;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="399" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-229" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-186" style="curved=1;startArrow=none;endArrow=block;exitX=0.67;exitY=1;entryX=1;entryY=0.22;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-189" value="semesters">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="462" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-230" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-186" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.94;entryX=1;entryY=0.07;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-190" value="studyProgrammeEditions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="656" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-231" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-191" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.87;entryX=0;entryY=0.28;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-192" value="group">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="505" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-232" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-191" style="curved=1;startArrow=none;endArrow=block;exitX=0.33;exitY=1;entryX=0.07;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-192" value="groups">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="742" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-233" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-191" style="curved=1;startArrow=none;endArrow=block;exitX=0.52;exitY=1;entryX=0.86;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-193" value="groupsRoles">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="828" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-234" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-191" style="curved=1;startArrow=none;endArrow=block;exitX=0.94;exitY=1;entryX=0;entryY=0.38;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-194" value="person">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1021" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-235" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-191" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.97;entryX=0;entryY=0.45;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-195" value="powers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1065" y="239" />
+              <mxPoint x="1065" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-236" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.68;entryX=0.99;entryY=0.41;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-192" value="groups">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1807" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-237" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.71;entryX=0;entryY=0.47;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="personId">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1895" y="239" />
+              <mxPoint x="1895" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-238" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.97;entryX=0.14;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-197" value="personGroupRoles">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2216" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-239" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=0.19;exitY=1;entryX=0.86;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-194" value="person">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2324" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-240" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=0.83;exitY=1;entryX=0.4;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-195" value="personResultingPowers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2635" y="239" />
+              <mxPoint x="2635" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-241" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.92;entryX=0.76;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-195" value="powers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2762" y="239" />
+              <mxPoint x="2762" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-242" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-196" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.74;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-198" value="roles">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2971" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-243" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-199" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-200" value="reservableUnits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-244" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-201" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.39;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-199" value="buildings">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5058" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-245" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-202" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.91;entryX=1;entryY=0.27;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-203" value="title">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="239" />
+              <mxPoint x="1125" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-246" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-202" style="curved=1;startArrow=none;endArrow=block;exitX=0.3;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-204" value="lecturers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1268" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-247" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-202" style="curved=1;startArrow=none;endArrow=block;exitX=0.67;exitY=1;entryX=0;entryY=0.47;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1402" y="239" />
+              <mxPoint x="1402" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-248" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-202" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.91;entryX=0.33;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-205" value="managementUnit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1556" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-249" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-206" style="curved=1;startArrow=none;endArrow=block;exitX=0.02;exitY=1;entryX=0;entryY=0.28;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-207" value="messages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5706" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-250" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-206" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.29;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-208" value="pendingConfirmations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5999" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-251" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-206" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=0;entryY=0.33;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-209" value="allReservations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6161" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-252" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-206" style="curved=1;startArrow=none;endArrow=block;exitX=0.97;exitY=1;entryX=0;entryY=0.29;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-209" value="reservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6285" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-253" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-205" style="curved=1;startArrow=none;endArrow=block;exitX=0.25;exitY=1;entryX=1;entryY=0.24;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-210" value="classifications">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1514" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-254" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-205" style="curved=1;startArrow=none;endArrow=block;exitX=0.56;exitY=1;entryX=0;entryY=0.47;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1677" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-255" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-205" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=1;entryY=0.44;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-203" value="title">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1789" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-256" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-211" style="curved=1;startArrow=none;endArrow=block;exitX=0.41;exitY=1;entryX=0;entryY=0.19;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="managementUnitId">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3337" y="239" />
+              <mxPoint x="3337" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-257" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-211" style="curved=1;startArrow=none;endArrow=block;exitX=0.65;exitY=1;entryX=0;entryY=0.47;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-212" value="timeSlot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3474" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-258" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.57;entryX=1;entryY=0.46;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-196" value="setAuthorisation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5537" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-259" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.58;entryX=0.04;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-206" value="createRepeatingReservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5716" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-260" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.65;entryX=0.65;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-206" value="createReservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6088" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-261" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.73;entryX=0;entryY=0.14;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-214" value="cancelFutureReservations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6264" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-262" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=0.14;exitY=1;entryX=0.11;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-214" value="cancelImportedReservation">
+          <mxGeometry relative="1" x="0.0223" y="4" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="6474" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-263" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=0.77;exitY=1;entryX=0.39;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-214" value="cancelReservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6656" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-264" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.82;entryX=0.61;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-214" value="deleteReservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6806" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-265" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.68;entryX=0.88;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-214" value="updateFutureReservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6981" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-266" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.63;entryX=1;entryY=0.11;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-214" value="updateReservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7158" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-267" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.61;entryX=1;entryY=0.43;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-212" value="createManagementUnitTimeSlot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7244" y="111" />
+              <mxPoint x="7244" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-268" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-213" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.59;entryX=1;entryY=0.44;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-212" value="createTimeSlot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7434" y="111" />
+              <mxPoint x="7434" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-269" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-215" style="curved=1;startArrow=none;endArrow=block;exitX=0.23;exitY=1;entryX=0.24;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3460" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-270" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-215" style="curved=1;startArrow=none;endArrow=block;exitX=0.34;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="idParent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3517" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-271" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-215" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.92;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="idsFaculties">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3610" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-272" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-215" style="curved=1;startArrow=none;endArrow=block;exitX=0.76;exitY=1;entryX=0;entryY=0.18;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-216" value="organisationalUnitType">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3755" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-273" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-194" style="curved=1;startArrow=none;endArrow=block;exitX=0.28;exitY=1;entryX=0.55;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-217" value="emails">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2013" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-274" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-194" style="curved=1;startArrow=none;endArrow=block;exitX=0.69;exitY=1;entryX=0;entryY=0.46;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2234" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-275" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-194" style="curved=1;startArrow=none;endArrow=block;exitX=0.93;exitY=1;entryX=0.72;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-218" value="photoUrl">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2359" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-276" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-209" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.94;entryX=0;entryY=0.08;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-219" value="beginDateTime">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6646" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-277" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-209" style="curved=1;startArrow=none;endArrow=block;exitX=0.61;exitY=1;entryX=0.62;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-219" value="endDateTime">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7018" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-278" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.52;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-186" value="currentAcademicYear">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="381" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-279" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.52;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-191" value="authenticatedUser">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="818" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-280" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.52;entryX=0;entryY=0.41;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-196" value="authorisation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1054" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-281" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.52;entryX=0;entryY=0.41;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-196" value="authorisations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1172" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-282" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.52;entryX=0.3;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-202" value="courses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1269" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-283" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.53;entryX=1;entryY=0.05;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-202" value="coursesByManagementUnit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1539" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-284" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.53;entryX=0.58;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-205" value="managementUnits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1684" y="111" />
+              <mxPoint x="1684" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-285" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.64;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-211" value="getAllManagementUnitTimeSlots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3389" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-286" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.78;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-215" value="organisationUnits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3609" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-287" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=0.64;exitY=1;entryX=1;entryY=0.42;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-194" value="searchPersons">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3859" y="111" />
+              <mxPoint x="3859" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-288" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.8;entryX=0;entryY=0.13;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-221" value="reservableUnitsReservations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4030" y="111" />
+              <mxPoint x="4030" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-289" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.57;entryX=1;entryY=0.16;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-221" value="reservationById">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4652" y="111" />
+              <mxPoint x="4652" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-290" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.56;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-222" value="getReservationTypes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4841" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-291" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.55;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-223" value="activeReservableUnits">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5058" y="111" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-292" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.54;entryX=0;entryY=0.41;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-212" value="getManagementUnitTimeSlots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5286" y="111" />
+              <mxPoint x="5286" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-293" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-220" style="curved=1;startArrow=none;endArrow=block;exitX=1.01;exitY=0.54;entryX=0;entryY=0.39;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-212" value="getTimeSlots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5459" y="111" />
+              <mxPoint x="5459" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-294" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-221" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.79;entryX=0;entryY=0.36;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-224" value="beginDate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3948" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-295" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-221" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.89;entryX=0;entryY=0.34;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-224" value="endDate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4045" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-296" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-221" style="curved=1;startArrow=none;endArrow=block;exitX=0.04;exitY=1;entryX=1;entryY=0.41;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="courseId">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4125" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-297" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-221" style="curved=1;startArrow=none;endArrow=block;exitX=0.31;exitY=1;entryX=1;entryY=0.42;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="managementUnitId">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4243" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-298" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-221" style="curved=1;startArrow=none;endArrow=block;exitX=0.65;exitY=1;entryX=1;entryY=0.44;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="reservationTypeId">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4395" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-299" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-221" style="curved=1;startArrow=none;endArrow=block;exitX=0.92;exitY=1;entryX=1;entryY=0.44;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="timeSlotId">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4515" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-302" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-214" style="curved=1;startArrow=none;endArrow=block;exitX=0.03;exitY=1;entryX=0.57;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-207" value="messages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6419" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-303" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-214" style="curved=1;startArrow=none;endArrow=block;exitX=0.42;exitY=1;entryX=0.51;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-208" value="pendingConfirmations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6679" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-304" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-214" style="curved=1;startArrow=none;endArrow=block;exitX=0.9;exitY=1;entryX=0.57;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-209" value="reservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6995" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-305" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-222" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=1;entryY=0.46;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4841" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-306" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-198" style="curved=1;startArrow=none;endArrow=block;exitX=0.12;exitY=1;entryX=0.99;entryY=0.44;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-187" value="validFrom">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2853" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-307" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-198" style="curved=1;startArrow=none;endArrow=block;exitX=0.8;exitY=1;entryX=0.99;entryY=0.45;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-187" value="validTo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3067" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-308" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-198" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.97;entryX=1;entryY=0.31;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-195" value="powers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3138" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-309" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-198" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.81;entryX=1;entryY=0.34;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-195" value="rolePowers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3222" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-310" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-223" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-201" value="campuses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Up4hm1GnuFCpgG7HTBCl-311" edge="1" parent="U1l074kegOmbQV9BW_uH-1" source="Up4hm1GnuFCpgG7HTBCl-212" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.59;entryX=1;entryY=0.47;rounded=0;" target="Up4hm1GnuFCpgG7HTBCl-188" value="id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5288" y="367" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,19 @@
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.9\linewidth]{images/diagrams/campus-structure-diagram.png} 
+\caption{Reservation model hierarchy}
+\label{fig:campus-structure-diagram}
+\end{wrapfigure}
+
+As you might have noticed, I always refereed to the typical university ``Classroom'' as Reservable Units. This is how Planon defines a Space that is Reservable ReservableSpaceUnit(RSU), meaning that an Order of type Reservation can be assigned to it.
+
+
+\noindent A space hierarchy exist, as can be seen represented in the Figure \ref{fig:campus-structure-diagram} , where:
+\begin{itemize}
+\tightlist
+\item A ReservableSpaceUnit(RSU) is a location information of an order
+\item A Space can have one or more Reservable Spaces
+\item A Property can have one or more Spaces
+\item Properties can be grouped together
+\end{itemize}
+
+\noindent This structure will result very helpful, specially when in the ProfilingMC  the reservable units used by USI will be added the, filtering them as currently, still due to Planon limitations, there are no specification on rooms assigned to USI, SUPSI or shared. This will be something that I will be point out to who handles Planon internally, as could result also useful for the whole management.   

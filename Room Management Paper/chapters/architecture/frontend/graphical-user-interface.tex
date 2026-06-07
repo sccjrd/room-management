@@ -1,0 +1,23 @@
+Starting off with the landing page, as can be seen from the Figure \ref{fig:reservations-view} down below, it features a calendar day view with the Rooms as columns. A sidebar is open by default on the left side of the component, where the user can select the wanted date and the rooms it has been given access to.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/views/reservations-view.png}
+    \caption{Landing page for Room Management}\label{fig:reservations-view}
+\end{figure}
+\noindent Getting back at the component, it's toolbar presents: 
+
+On the left side the current day button, with arrows to move to nearby dates, and the current date selected represented as text.
+
+On the right, the toggle button to open or close the sidebar. In case a user has \texttt{CAN\_EDIT} access to even one room, the NEW button appears, so that the user from there can create a new reservation.
+If a user has also been given access as a general power \texttt{CAN\_SEE\_CANCELLED}, the toggle button between the new and the sidebar appears, and the user can see the cancelled reservations. 
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{images/views/reservation-example-view.png}
+    \caption{Example of details of a reservation}\label{fig:reservation-example-view}
+\end{figure}
+As I didn't like at all Planon Reservation form, I've tried my best to get in the final user head and try to improve the view. The Figure \ref{fig:reservation-example-view} shows an example of the view of a reservation of a course. This is a peculiar view, as it is one of the requirements internal flows, being that: 
+If a user select the reservation Type as USI Course, the form allows you to search, after selecting a Management Unit(MU), the course you want to reserve it for, assigning the Reference as the professor and showing also the available time slot depending on the MU selected.
+
+The TimeSlots are handled in a different view (See Figure \ref{fig:time-slots-view}), where you can Create, Delete, Assign and Remove one to any MU. Lasts but not least views also for managing peoples Groups, Roles and Powers and one to add/remove Planon's defined Rooms to the Inside list where created to fully make at least the Administrator Role definable, making it compatible with the future Inside Profiling Implementation (See Figures \ref{fig:authorization-view} and \ref{fig:current-rooms-view}). 

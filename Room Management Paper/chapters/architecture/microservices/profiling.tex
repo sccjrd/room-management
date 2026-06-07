@@ -1,0 +1,13 @@
+The ProfilingMC supplies roles, groups, and powers. These attributes drive access control in both the UI and the backend (for example, who can create, edit, or view reservations). At the time of this project, profiling capabilities were still being expanded, which is why some authorization features are staged for later roll out.
+\begin{minted}{csharp}
+#region  constant: Powers
+public enum PowerAction
+{
+    CAN_EDIT,
+    CAN_SEE_CANCELLED,
+    CAN_READ
+}
+#endregion
+\end{minted} 
+This are already defined powers that will be assigned to the user depending of what group will be part of. \texttt{CAN\_READ} and \texttt{CAN\_EDIT} refer to the power on the single Reservable Unit, telling if a user in a specific RSU can edit or only view the reservation.
+For now from the Planon Graphical Planner\ref{fig:planon-graphical-planner} a Reservation that is cancelled cannot be seen, unless you manually search that specific reservation in the Reservation List. I instead let the USER decide to see it or not, as long as they have the \texttt{CAN\_SEE\_CANCELLED} power.

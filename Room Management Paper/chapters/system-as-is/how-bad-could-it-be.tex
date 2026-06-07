@@ -1,0 +1,11 @@
+The real problem of having this two systems is how they share their data and keep up to date. First thing first, Planon has two definitions that resemble a reservation as Business Object(BO)\footnote{In Planon ProCenter, a Business object (BO) is a logical unit of functionality that refers to a facility management or real estate concept. For example: properties, work orders, requests, budget types. \cite{planon-business-objects}}: 
+
+Reservation created in Planon (\texttt{UsrReservationMeetingRoom}) thought it's Graphic User Interface(GUI) and reservation imported (\texttt{UsrReservationImported}). Both are very similar Data Transfer Objects (DTO), with the main difference being that a UsrReservationImported cannot be modified through Planon's GUI, forcing users that need to edit a reservation created thought Gestione Aule to edit it from there.  
+
+The synchronization strategy uses Planon-provided scripts, that re-import reservations in batches: in the first round, all reservations are marked. then the total amount of the reservations is processed, creating them again as imported. The delta remains marked as unfulfilled, and in a third round, the unfulfilled reservations are cancelled. In the next full round, the new reservation will be added and marked as confirmed.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{images/reservation-imported-additional-info.png}
+    \caption{System import creation info of a Reservation from Gestione Aule}\label{fig:reservation-imported-additional-info}
+\end{figure}
+This workflow preserves Planon as the source of truth but adds complexity. Another risk is recurrence. Planon does not expose high-level recurrence rules via the API; instead, how I learned thought the hard way, each occurrence must be created explicitly. This shifts responsibility to the application: it must expand recurrence rules into individual dates, manage batch creation, and handle partial failures. These constraints affect both UI design and backend orchestration.
