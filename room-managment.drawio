@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="8">
   <diagram name="requirement-analysis" id="A5RTyuyT6na7FHzE7NFr">
-    <mxGraphModel dx="2717" dy="1079" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1574" dy="1079" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -89,7 +89,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="glQdmG-a7vS9XO5ScA-D" name="campus-structure">
-    <mxGraphModel dx="336" dy="698" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="468" dy="698" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -117,7 +117,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="USCVpZ9kwGvZEmoA5icH" name="architecture-structure">
-    <mxGraphModel dx="564" dy="1032" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1712" dy="989" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -128,7 +128,7 @@
         </object>
         <object placeholders="1" c4Name="Room Management MC" c4Type="Backend" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="reservatioon operations, &#xa;authorizations, &#xa;rooms, time-slot " label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="EmFPqs1BvpW8NMW9zJDm-5">
           <mxCell parent="1" style="shape=hexagon;size=40;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=13;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
-            <mxGeometry height="170" width="200" x="199.89" y="300" as="geometry" />
+            <mxGeometry height="170" width="200" x="199.89" y="305" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="Planon MC" c4Type="Facade" c4Technology="C#, .NET 10, &#xa;graphql-dotnet" c4Description="translate GraphQL request &#xa;into Planon REST API calls" label="&lt;font&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="EmFPqs1BvpW8NMW9zJDm-7">
@@ -193,9 +193,9 @@
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="Sends GraphQL queries &#xa;and mutations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-7">
+        <object placeholders="1" c4Type="Relationship" c4Technology="GraphQL" c4Description="Sends GraphQL &#xa;queries and &#xa;mutations" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="McxaU9TJ4fjNZnkQiOqJ-7">
           <mxCell edge="1" parent="1" source="EmFPqs1BvpW8NMW9zJDm-4" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;" target="EmFPqs1BvpW8NMW9zJDm-5">
-            <mxGeometry relative="1" width="240" x="0.3333" as="geometry">
+            <mxGeometry relative="1" width="240" x="-0.1264" as="geometry">
               <mxPoint as="offset" />
               <mxPoint x="469.89" y="640" as="sourcePoint" />
               <mxPoint x="709.89" y="640" as="targetPoint" />
@@ -352,7 +352,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="minimal-microservice-architecture-diagram" id="EPl5JE6mLicgWP26QEUP">
-    <mxGraphModel dx="2054" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="796" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="lYOz94Fxmeqt_zWeIuHa-0" />
         <mxCell id="lYOz94Fxmeqt_zWeIuHa-1" parent="lYOz94Fxmeqt_zWeIuHa-0" />
@@ -586,43 +586,43 @@
     </mxGraphModel>
   </diagram>
   <diagram name="horizontal-planon-graphql-calls" id="p_EdtfWq_2vLAYLqbY87">
-    <mxGraphModel dx="3266" dy="1396" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2416" dy="1396" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="oGGPfK6J19VFyIPMSz8Z-0" />
         <mxCell id="oGGPfK6J19VFyIPMSz8Z-1" parent="oGGPfK6J19VFyIPMSz8Z-0" />
         <object placeholders="1" c4Name="createReservation" c4Type="output" c4Technology="CreateReservationResponse" c4Description="create a reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-2">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="50" y="480" as="geometry" />
+            <mxGeometry height="120" width="240" x="890" y="490" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="cancelReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-3">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];gradientColor=none;" vertex="1">
-            <mxGeometry height="120" width="240" x="560" y="610" as="geometry" />
+            <mxGeometry height="120" width="240" x="1400" y="620" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="updateFutureReservations" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="If a reservation is repeating, update all of them" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-4">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#4084BA;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="300" y="610" as="geometry" />
+            <mxGeometry height="120" width="240" x="1140" y="620" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="updateReservation" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="update a single reservation" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-5">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="50" y="610" as="geometry" />
+            <mxGeometry height="120" width="240" x="890" y="620" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="MutationKey&#xa;" c4Type="ContainerScopeBoundary" c4Application="GraphQLKey" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-6">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="310" width="770" x="40" y="470" as="geometry" />
+            <mxGeometry height="310" width="770" x="880" y="480" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="createRepeatingReservation" c4Type="output" c4Technology="CreateReservationResponse" c4Description="create a reservation with a recurrence rule and group" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-7">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="300" y="480" as="geometry" />
+            <mxGeometry height="120" width="240" x="1140" y="490" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="cancelFutureReservations" c4Type="output" c4Technology="ReservationOperationResponse" c4Description="cancel a reservation and it&#39;s recurrences" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-9">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#4084BA;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#4084BA;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="560" y="480" as="geometry" />
+            <mxGeometry height="120" width="240" x="1400" y="490" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="oGGPfK6J19VFyIPMSz8Z-10" edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" source="oGGPfK6J19VFyIPMSz8Z-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="oGGPfK6J19VFyIPMSz8Z-5">
@@ -630,63 +630,63 @@
         </mxCell>
         <object placeholders="1" c4Name="getReservartionById" c4Type="output" c4Technology="PlanonReservationModel" c4Description="Get full reservation details by Id (Syscode)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-11">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="560" y="330" as="geometry" />
+            <mxGeometry height="120" width="240" x="1400" y="340" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="getPropertiesWith&#xa;ReservationUnitSpaces" c4Type="output" c4Technology="PropertyGroupModel" c4Description="Gets property/space hierarchy with availability" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-12">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="50" y="200" as="geometry" />
+            <mxGeometry height="120" width="240" x="890" y="210" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="getReservations" c4Type="output" c4Technology="[PlanonReservatinModel]" c4Description="Gets a list of Reservations given the date and the reservation unit ids" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-13">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="300" y="200" as="geometry" />
+            <mxGeometry height="120" width="240" x="1140" y="210" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="getReservartionBy&#xa;RepeatGroup" c4Type="output" c4Technology="[PlanonReservationModel]" c4Description="Get recurrent reservations united (RepeatGroup)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-14">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="560" y="200" as="geometry" />
+            <mxGeometry height="120" width="240" x="1400" y="210" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="QueryKey" c4Type="ContainerScopeBoundary" c4Application="GraphQLKey" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-15">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="270" width="770" x="40" y="190" as="geometry" />
+            <mxGeometry height="270" width="770" x="880" y="200" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Type="Relationship" c4Technology="REST / PLANONKEY header" c4Description="REST API calls for Planon BO:&#xa;Reservation&#xa;ReservationSpaceUnit&#xa;UsrReservationImported&#xa;UrsReservationMeetingRoom" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-17">
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;labelBorderColor=none;textShadow=0;">
             <mxGeometry relative="1" width="240" x="-0.013" as="geometry">
               <mxPoint as="offset" />
-              <mxPoint x="540" y="900" as="sourcePoint" />
-              <mxPoint x="840" y="900" as="targetPoint" />
+              <mxPoint x="1380" y="910" as="sourcePoint" />
+              <mxPoint x="1680" y="910" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
         <object placeholders="1" c4Name="PlanonAPI" c4Type="ContainerScopeBoundary" c4Application="PlanonMC" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-18">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="1000" width="810" x="20" y="10" as="geometry" />
+            <mxGeometry height="1000" width="810" x="860" y="20" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="PlanonRequest" c4Type="Component" c4Technology="C#" c4Description="Exposes the GraphQLKey calls so that other microservices can use them" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-19">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="300" y="20" as="geometry" />
+            <mxGeometry height="120" width="240" x="1140" y="30" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="PlanonService" c4Type="Component" c4Technology="C#" c4Description="Core facade- transaltes grapQL request into PlanonRest calls handling auth" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-20">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1ba1e2;align=center;arcSize=6;strokeColor=#006EAF;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];fontColor=#ffffff;" vertex="1">
-            <mxGeometry height="120" width="240" x="300" y="880" as="geometry" />
+            <mxGeometry height="120" width="240" x="1140" y="890" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="GraphQL Schema" c4Type="SystemScopeBoundary" c4Application="GraphQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="oGGPfK6J19VFyIPMSz8Z-21">
           <mxCell parent="oGGPfK6J19VFyIPMSz8Z-1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="650" width="790" x="30" y="180" as="geometry" />
+            <mxGeometry height="650" width="790" x="870" y="190" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Type="Relationship" id="oGGPfK6J19VFyIPMSz8Z-22">
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;startArrow=blockThin;startFill=1;">
             <mxGeometry relative="1" width="240" as="geometry">
-              <mxPoint x="440" y="830" as="sourcePoint" />
-              <mxPoint x="440" y="880" as="targetPoint" />
+              <mxPoint x="1280" y="840" as="sourcePoint" />
+              <mxPoint x="1280" y="890" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
@@ -694,32 +694,32 @@
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
             <mxGeometry relative="1" width="240" x="0.1366" as="geometry">
               <mxPoint as="offset" />
-              <mxPoint x="10" y="60" as="sourcePoint" />
-              <mxPoint x="300" y="60" as="targetPoint" />
+              <mxPoint x="850" y="70" as="sourcePoint" />
+              <mxPoint x="1140" y="70" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
         <object placeholders="1" c4Type="Relationship" id="md1j6mlk376YCjWivEM1-0">
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;startArrow=none;startFill=0;">
             <mxGeometry relative="1" width="240" as="geometry">
-              <mxPoint x="440" y="140" as="sourcePoint" />
-              <mxPoint x="440" y="180" as="targetPoint" />
+              <mxPoint x="1280" y="150" as="sourcePoint" />
+              <mxPoint x="1280" y="190" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
         <object placeholders="1" c4Type="Relationship" id="k3qnh-YciNSnohO7RZec-0">
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;startArrow=blockThin;startFill=1;">
             <mxGeometry relative="1" width="240" as="geometry">
-              <mxPoint x="400" y="140" as="sourcePoint" />
-              <mxPoint x="400" y="180" as="targetPoint" />
+              <mxPoint x="1240" y="150" as="sourcePoint" />
+              <mxPoint x="1240" y="190" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
         <object placeholders="1" c4Type="Relationship" id="k3qnh-YciNSnohO7RZec-1">
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;">
             <mxGeometry relative="1" width="240" as="geometry">
-              <mxPoint x="400" y="830" as="sourcePoint" />
-              <mxPoint x="400" y="880" as="targetPoint" />
+              <mxPoint x="1240" y="840" as="sourcePoint" />
+              <mxPoint x="1240" y="890" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
@@ -727,8 +727,8 @@
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;labelBorderColor=none;textShadow=0;startArrow=blockThin;startFill=1;">
             <mxGeometry relative="1" width="240" x="-0.013" as="geometry">
               <mxPoint as="offset" />
-              <mxPoint x="540" y="970" as="sourcePoint" />
-              <mxPoint x="840" y="970" as="targetPoint" />
+              <mxPoint x="1380" y="980" as="sourcePoint" />
+              <mxPoint x="1680" y="980" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
@@ -736,8 +736,8 @@
           <mxCell edge="1" parent="oGGPfK6J19VFyIPMSz8Z-1" style="endArrow=none;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=0;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=blockThin;startFill=1;">
             <mxGeometry relative="1" width="240" x="0.0345" as="geometry">
               <mxPoint as="offset" />
-              <mxPoint x="10" y="110" as="sourcePoint" />
-              <mxPoint x="300" y="110" as="targetPoint" />
+              <mxPoint x="850" y="120" as="sourcePoint" />
+              <mxPoint x="1140" y="120" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
