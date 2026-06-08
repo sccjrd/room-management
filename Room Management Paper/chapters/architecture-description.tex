@@ -1,11 +1,11 @@
-The application is built around the USI Inside application stack. The frontend is responsible for user interaction, scheduling, and validation, while the backend exposes GraphQL\cite{graph-ql} calls that aggregates multiple institutional services. 
+The application is built around the USI Inside application stack. The frontend is responsible for user interaction, scheduling, and validation, while the backend exposes GraphQL~\cite{graph-ql} calls that aggregate multiple institutional services. 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.90\linewidth]{images/diagrams/architecture-structure-diagram.png}
+    \includesvg[width=0.90\linewidth]{images/svg-diagrams/architecture-structure-diagram.svg}
     \caption{Simple architecture structure diagram}
     \label{fig:architecture-structure-diagram}
-\end{figure}
-The overall architecture keeps Planon as the source of truth for reservations, while keeping in-house active-rooms, people, courses, roles and configurations.
+\end{figure}    
+The overall architecture keeps Planon as the source of truth for reservations, while keeping in-house active rooms, people, courses, roles and configurations.
 
 \newpage
 \subsection{Microservices}

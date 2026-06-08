@@ -1,13 +1,8 @@
-The inside Microservices(MC) structure is based on a ASP Core dot-net server linking all the Microservices through request methods, integrated with exposed GraphQL calls. The Figure \ref{fig:architecture-structure-diagram} shows the Room Management System main relations with other Microservices.
-% \begin{figure}[H]
-%     \centering
-%     \includegraphics[width=1\linewidth]{images/diagrams/minimal-microservice-architecture-diagram.png}
-%     \caption{Main microservices architecture for the Room Management System}
-%     \label{fig:minimal-microservice-architecture-diagram}
-% \end{figure}
+The Inside Microservices ($\mu$S) structure is based on a ASP.NET Core server linking all the Microservices through request methods, integrated with exposed GraphQL calls. The Figure~\ref{fig:architecture-structure-diagram} shows the Room Management System main relations with other Microservices.
 
 I decided to create two separate microservices: Room Management and Planon, in order to keep responsibilities and relationships clearly separated.
-The Planon microservice is responsible for all communication with Planon through its REST APIs providing a dedicated integration layer that can be extended in the future if needed with additional Planon BOs\cite{planon-business-objects}.
+The Planon microservice is responsible for all communication with Planon through its REST APIs~\cite{planon-rest-api}providing a dedicated integration layer that can be extended in the future if needed with additional Planon BOs~\cite{planon-business-objects}.
+
 Room Management, on the other hand, uses its own domain models rather than directly relying on Planon's, helping maintain an internal domain-driven design and consistent in-house modelling standards. It also reduces dependency on Planon, ensuring that if Planon is replaced in the future, the core business models and logic can remain largely unchanged, minimizing the effort required to transition to another solution or to develop an in-house replacement.
 
 

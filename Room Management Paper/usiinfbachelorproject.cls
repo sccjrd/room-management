@@ -247,6 +247,7 @@
 \RequirePackage{subcaption}
 \RequirePackage{minted}
 \RequirePackage{wrapfig}
+\RequirePackage{svg}
 %%% switch on hyperref support
 \ifthenelse{\boolean{@hypermode}}{%
 \RequirePackage[unicode,plainpages=false,pdfpagelabels,breaklinks]{hyperref}
