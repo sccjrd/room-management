@@ -745,7 +745,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="room-management-graphql-calls" id="AKiHzdm6KRWrqC4RG-0I">
-    <mxGraphModel dx="2918" dy="4068" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2735" dy="2930" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="U1l074kegOmbQV9BW_uH-0" />
         <mxCell id="U1l074kegOmbQV9BW_uH-1" parent="U1l074kegOmbQV9BW_uH-0" />
