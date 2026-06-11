@@ -1,24 +1,26 @@
-
-
-\paragraph{\textbf{Planon}}is powerful but generic \andrea{Devi descrivere meglio il prodotto e spiegare che è pensato per fare molto di più di quello per cui viene usato - no?}. It exposes many modules and workflows that are not relevant for classroom scheduling \andrea{serve un esempio}, which makes the reservation flow slower and harder to learn. In the cloud version \andrea{chiarisci che è quella che viene utilizzata}, customization is limited, especially for custom fields and UI changes, so it is difficult to tailor the interface to \acrshort{usi}-specific policies (courses, academic units, reservation types). As a result, simple tasks require navigating multiple screens and terminology that is not aligned with the university context.
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.90\linewidth]{images/planon-graphical-planner.png}
-    \caption{Planon Graphical Planner view for the East Campus Reservable Spaces}\label{fig:planon-graphical-planner}
-\end{figure}
-
-Another important downside is the cost. Having it moved to a cloud service, each user who needs to use Planon needs to be assigned a personal license, which of course is not free.
-
-\paragraph{\textbf{Gestione Aule}} on the other hand, is a system built in 2009, with the technology and requirements of the time, like the reservation types, that each organization needed, the strict time-slots reservations for faculty, the search of a course when creating a reservation, the possibility to synchronize people's calendars and the confirmation via mail to the assigned people.  
+Gestione Aule is a system built in 2009 around the concrete requirements \acrshort{usi} had at the time. In particular: each organizational unit has defined reservation types; courses were granted strict, fixed time-slot reservations for their teaching activities depending on the faculty requirements; and every reservation could trigger a confirmation email to the assigned people.  
 % \andrea{riprendile e descrivile.} 
-It matches \acrshort{usi}`s domain better but has become technically outdated. The UI is not responsive, making it difficult to navigate
+The UI (Figure~\ref{fig:gestione-aule}) is built on a non-responsive, fixed-width layout designed for desktop screens of the time: on smaller or higher-resolution displays, panels and tables overlap with no possibility to scroll between columns. 
 % \andrea{spiega cosa implica questa cosa}
-, the interaction model is slow \andrea{elenca problemi correlati a questo ed espandi}, and the user experience does not scale to current expectations \andrea{suvvia, puoi espandere anche questa cosa}. The system also lacks modern integration patterns \andrea{for exmaple?} and makes it hard to evolve features such as recurring reservations, advanced permissions, and richer metadata \andrea{for example?}.
+% \andrea{elenca problemi correlati a questo ed espandi},
+% \andrea{suvvia, puoi espandere anche questa cosa}.
+% \andrea{for exmaple?}
+% and makes it hard to evolve features such as recurring reservations, advanced permissions, and richer metadata \andrea{for example?}.
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.90\linewidth]{images/gestione-aule.png}
+    \includegraphics[width=0.9\linewidth]{images/gestione-aule.png}
     \caption{Gestione Aule view for the Red Building rooms}\label{fig:gestione-aule}
 \end{figure}
+Beyond layout, the interaction model itself is slow: most actions trigger a full page reload, there is no client-side validation or autocomplete when searching for a course, room, or person, and conflicts, such as a room already being booked, are only reported after the form is submitted, rather than while the user is selecting a slot. As the number of reservations, especially recurring ones, has grown over the years, this step-by-step, reload-heavy workflow no longer scales to what users expect from a modern web application, where instant feedback, drag-based calendar interactions, and bulk operations are the norm.
+The system also lacks modern integration patterns with the current stack (GraphQL calls), so any data exchange happens through manual exports or direct database access rather than through well-defined integration contracts. This rigid design also makes it hard to evolve the data model to support today's metadata of courses, time-slots, personnel and others.
 
-\andrea{Ci vorrebbe un domain model che spieghi il dominio :)}
-\jordi{non esiste una vera e propia doc ma vedo cosa riesco a tirare fuori}
+
+% \andrea{Devi descrivere meglio il prodotto e spiegare che è pensato per fare molto di più di quello per cui viene usato - no?}
+\noindent Planon on the other hand is powerful but generic. It is a full Integrated Workplace and Facility Management suite, covering the entire lifecycle of a building and its assets. The cloud version of Planon available for both institutions exposes all of these other modules that can be seen side by side with Reservations in its main navigation: Figure~\ref{fig:planon-graphical-planner} shows, among others, Maintenance planner, Meters, Moves, Orders, Personnel, Purchasing, Resource planner and Service desk listed in the sidebar alongside the Reservations module. \acrshort{usi}, however, only use the small slice of this suite dedicated to reservable spaces and their bookings. This makes the reservation flow slower and harder to learn. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{images/planon-graphical-planner.png}
+    \caption{Planon Graphical Planner view with focus on Reservations for the East Campus Reservable Spaces}\label{fig:planon-graphical-planner}
+\end{figure}
+In this cloud version, customization is limited, especially for custom fields and UI changes, so it is difficult to tailor the interface to \acrshort{usi}-specific policies (courses, academic units, reservation types). As a result, simple tasks require navigating multiple screens and terminology that is not aligned with the university context.
+\newpage
