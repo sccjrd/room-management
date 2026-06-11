@@ -1,0 +1,83 @@
+\documentclass[]{usiinfbachelorproject}
+\makeglossaries\input{chapters/acronyms}
+
+\captionsetup{labelfont={bf}}
+\author{Francesc Jordi Sacco Cremonesi}
+
+% andrea: Rivedere titolo
+\title{The new USI Room Management System}
+% jordi: almeno il sottotitolo è simpatico dai?
+% \subtitle{How do we Planon manage this?}
+\subtitle{How do we \emph{Planon} get rid of a legacy system}
+\versiondate{\today}
+
+\begin{committee}
+\advisor[Universit\`a della Svizzera Italiana, Switzerland]{Dr.}{Andrea}{Mocci}
+\assistant[Universit\`a della Svizzera Italiana, Switzerland]{Eng.}{Riccardo}{Mantegazzini}
+\end{committee}
+
+\abstract{This engineering project report 
+% \andrea{engineering project report?} 
+presents the redesign of the room reservation experience at \acrfull{usi}, replacing the legacy \emph{Gestione Aule} application 
+% \andrea{application?} 
+and reducing the operational friction of Planon, a software for building management 
+% \andrea{Devi spiegare almeno con una frase che cosa è}
+. The project delivers a \emph{USI Inside} application integrating Planon's \acrshort{rest} \acrshort{api}. The new system improves usability, makes recurring reservations reliable, and enforces role-based access through institutional services. The work covers requirements analysis, system architecture, integration with multiple microservices, and the implementation of a custom scheduling UI tailored to university classrooms. The result is a modern, responsive interface that aligns with existing institutional data sources (courses, people, management units) while keeping Planon as the source of truth for reservations. The project also highlights the challenges of integrating a facilities management platform into a focused academic use case and proposes steps toward production readiness.}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\listoffigures
+\newpage
+\printglossary[type=\acronymtype, nonumberlist]
+\newpage
+
+
+
+\section{Introduction}\label{introduction}
+\input{chapters/introduction}
+
+\newpage
+\section{System as is}\label{system_as_is}
+\input{chapters/system-as-is}
+
+
+\section{Requirement Analysis}\label{requirement-analysis}
+\input{chapters/requirement-analysis}
+
+\newpage
+\section{Architecture description}\label{architecture-description}
+\input{chapters/architecture-description}
+
+\newpage
+
+\section{Challenges encountered}\label{challenges-encountered}
+\input{chapters/challenges-encountered}
+
+\section{User feedback}\label{user-feedback}
+\input{chapters/user-feedback}
+
+\section{Next Steps}\label{next-steps}
+\input{chapters/next-steps}
+
+\section{Conclusion}\label{conclusion}
+\input{chapters/conclusion}
+
+\newpage
+\section*{Acknowledgments}
+\input{chapters/acknowledgments}
+
+\newpage
+\appendix
+
+\begin{flushleft}
+\bibliographystyle{abbrv}
+\bibliography{references}
+\end{flushleft}
+
+\newpage
+\input{chapters/extra-images}
+
+
+
+\end{document}

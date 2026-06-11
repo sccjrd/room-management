@@ -1,0 +1,36 @@
+% general problem
+Managing rooms and their reservations could seem trivial from a user perspective, after all we are so used to have a calendar in our pocket now a days and creating an event or a reminder in it is just a click away, but no one considers that when something needs to be build for a specific workspace with specific workflows, everything then start to become bigger and bigger.
+
+% usis case  
+Taking \acrshort{usi}'s requirements as an example, their rooms need to be of different kind, like classrooms or meeting rooms, and this rooms have different kind of reservation rules, like one allows to have overlapping reservations whereas one needs to be more strict. Another requirement strict to universities are courses reservations. You shouldn't be able to reserve a course into a reservable space of type meeting rooms, only on type classrooms, but you could reserve private meetings (like a thesis discussion) in a classroom. You should be sure that a reservable space for a course, of type recurrent event, fit's the actual courses requirements for the entire semester, like the  and There are plenty of reservation types with each one a different set of rules, like be able to record, have an interactive board or the maximum amount of possible students. 
+% what we have
+At \acrshort{usi}, we have an application, or better two to manage this reservable spaces. One build in-house, Gestione Aule~\cite{usi-gestione-aule}, in 2009 by the \acrshort{usi}'s IT team that follows the architecture and requirements of those years and Planon, a on-cloud software for building management, introduced in 2021 by \acrfull{supsi} for managing the newly build East Campus~\cite{usi-east-campus}, situated next to \acrshort{usi}'s main campus in Lugano. 
+Currently, the Gestione Aule is considered outdated, as the interface is both slow and non-responsive compared to today's standards, and limited with the integration with Planon, which is needed as \acrshort{usi} and \acrshort{supsi} share some reservable units and spaces in the East Campus. Planon on the other hand isn't optimized for what 
+the \acrshort{usi}'s workflow is, like the reservation type, courses information and user's roles and accesses. 
+% the solution
+The goal of this project is solving both problems, merging both applications features and building an Inside business application, aiming at enhancing the user experience and user interface for managing reservations on all reservable units of the \acrfull{usi}. The main goals are preserving institutional integration and governance while providing a faster, clearer, and more task-oriented experience for classroom bookings at \acrshort{usi}.
+
+% structure report 
+This engineering project report will go through: the \emph{System as is}~\ref{system_as_is}, looking more specifically what are the current options and the problems we are aiming to solve, the \emph{Requirement Analysis}~\ref{requirement-analysis}, so what are the project goals and features to include, the overall \emph{Architecture}~\ref{architecture-description}, so the backend, frontend and deployment, the \emph{Challenges encountered}~\ref{challenges-encountered} throughout the project finishing off with what the \emph{Users}~\ref{user-feedback} think about the application and the \emph{Next steps}~\ref{next-steps} that I will take in the future.
+
+% the project
+This project has been made possible thanks to a proposal put forward by Riccardo Mantegazzini, Head of \acrshort{usi}'s IT Service~\cite{usi-it-service}, and Giacomo Toffetti~\cite{giacomo}, \acrshort{usi}'s IT Service Business Applications Service coordinator, and to the fact that I have been given the opportunity, having proven myself during an internship last summer, to work alongside them for the past eight months, assisting with project maintenance whilst learning to work as part of a team and gaining a thorough understanding of the development stack, called Inside.
+      
+
+
+% \andrea{This chapter starts in a little informal way. You should rewrite in a more formal way.}
+% This project was proposed to me by Riccardo Mantegazzini, currently the head of USI's IT Service~\cite{usi-it-service} and Giacomo Toffetti~\cite{giacomo}, the coordinator of the USI IT Business Applications Service \jordi{renamed from Business Applications Development Team as i just looked up their name from the search page}\andrea{is there a URL inside USI for this team?} \jordi{nope, and also this acronym was created by me, BAD Team would have been funnier ma gli voglio bene a loro }as a bachelor project idea. Dr. Andrea Mocci, my co-advisor, liked the idea as a user of the current in-house system and curious to see what would come out of it. \andrea{Again, too formal.}\jordi{i think u meant informal right?}
+% \andrea{The perspective here should be significantly different: You should start with the context: why managing rooms in a university is not a trivial aspect, listing all the unique characteristics of such a problem (courses, seminars, room spaces, etc.) Then you should introduce the specifics of the problem you're going to solve: At USI there is a legacy system plus a new proprietary backend, Planon... etc etc., and this requires...  Then your solution: What you're going to do, which approximately is what you list below.}
+
+% The goal is to enhance the user experience and user interface for managing reservations on all reservable units of the Università della Svizzera italiana (USI)~\cite{usi-website} 
+% \andrea{Usa un package per gli acronimi così che sei sicuro di introdurre USI una sola volta, poi sempre l'acronimo. Come vedi sopra hai già usato USI senza averlo introdotto}
+% , by building an Inside business application following the BAT structure, preserving institutional integration and governance while providing a faster, clearer, and more task-oriented experience for classroom bookings at USI. All of this to say that the current system is outdated and the cloud alternative is limited, so building it in-house seems to be the best option.  \andrea{Questa parte dovresti metterla prima: spiegare perche' e' outdated (uso di tecnologie vecchie, non integrazione con PLanon, etc.etc.) e perche' le cloud alternatives sono limited. Questo prima di spiegare la tua soluzione.}  
+
+% You might be wondering how a bachelor student should manage to learn an entire development stack, figure out how everything works, and build an application in two months, but luckily this wasn't the case. I had the opportunity, after proving myself through an internship last summer, to keep working with the BAT for the past six months, helping them out with projects maintenance while learning a lot how to work in a team and, of course, how the stack worked. \andrea{Ahahah, again too informal. Devi scrivere la stessa cosa ma magari un po' meno passive-aggressive. Diciamo che devi descrivere questa cosa in maniera più formale, per esempio: This project leveraged the background knowledge acquired by its author in the context of ....}
+
+
+\andrea{Dovresti espandere a circa 1 pagina e mezzo / 2 almeno.}
+
+
+% \andrea{Manca una sezione che descriva la struttura del report, capitolo per capitolo.}
+

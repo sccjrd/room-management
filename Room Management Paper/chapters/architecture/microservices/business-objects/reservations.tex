@@ -1,9 +1,0 @@
-\noindent domain includes two main Planon BO~\cite{planon-business-objects}: \texttt{UsrReservationMeetingRoom} for native reservations and \texttt{UsrReservationImported} for imported reservations. This distinction is essential for synchronization with USI systems, since imported reservations cannot be edited directly in the Planon GUI.
-The Figure~\ref{fig:planon-reservation-form} below is the view form of a reservation with its main fields.  
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=1\linewidth]{images/planon-reservation-form.png}
-    \caption{Planon reservation form}
-    \label{fig:planon-reservation-form}
-\end{figure}
-All the CRUD operation for a reservation now point to the \texttt{UsrReservationMeetingRoom}, as the Imported version wants to be dismissed, in favour of one unique BO. More specifically, we have the \texttt{getReservations} call, which gets a list of the reservations given a date and time, more specific calls for a given reservation linked reservations (\texttt{getReservationByRepeatGroup}), and when all the data for a specific one is needed (\texttt{getReservationById}). I still managed to distinguish a reservation if imported or not; this will become more important later on frontend-wise (see~\ref{graphical-user-interface}). The remaining mutations are create(Repeating), update(Future) and cancel(Future) reservation(s); unfortunately, Planon doesn't allow bulk operations, so a call through the Batch\footnote{Batch endpoint~\cite{planon-batch-endpoint}: a way to send up to 20 requests in one go. Each request will have a separate response inside the response and is identified by the id set in the request.} endpoint has to be done for reach reservation, as explained in the Recurring Reservations~\ref{planon-recurring-reservations} section.
