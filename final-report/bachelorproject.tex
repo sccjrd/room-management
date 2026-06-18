@@ -9,11 +9,13 @@
 % jordi: almeno il sottotitolo è simpatico dai?
 % \subtitle{How do we Planon manage this?}
 \subtitle{How do we {\normalfont\emph{Planon}} getting rid of a legacy system}
+% so fun fact, the title, subtitle and date have a different font, called URW Classico that doesn`t have an italic style, so the only way to have planon emph style is to use the normalfont commmand. Do you like it or is it too obvious, wich is also partially the goal i mean ....
+% othere funfact the \renewcommand{\sfdefault}{uop} isn't a font that actually has T1 shapes 
 \versiondate{\today}
 
 \begin{committee}
 \advisor[Universit\`a della Svizzera Italiana, Switzerland]{Dr.}{Andrea}{Mocci}
-\assistant[Universit\`a della Svizzera Italiana, Switzerland]{Eng.}{Riccardo}{Mantegazzini}
+\assistant[Universit\`a della Svizzera Italiana, Switzerland]{}{Riccardo}{Mantegazzini}
 \end{committee}
 
 \abstract{This engineering project report presents the redesign of the room reservation experience at \acrfull{usi}, replacing the legacy \emph{Gestione Aule} application and reducing the operational friction of Planon, a software for building management. The project delivers a \emph{USI Inside} application integrating Planon's \acrshort{rest} \acrshort{api}. The new system improves usability, makes recurring reservations reliable, and enforces role-based access through institutional services. The work covers requirements analysis, system architecture, integration with multiple microservices, and the implementation of a custom scheduling UI tailored to university classrooms. The result is a modern, responsive interface that aligns with existing institutional data sources (courses, people, management units) while keeping Planon as the source of truth for reservations. The project also highlights the challenges of integrating a facilities management platform into a focused academic use case and proposes steps toward production readiness.}
@@ -53,6 +55,7 @@
 \section{Next Steps}\label{next-steps}
 \input{chapters/next-steps}
 
+\newpage
 \section{Conclusion}\label{conclusion}
 \input{chapters/conclusion}
 

@@ -202,7 +202,7 @@
 
 %%%%%%%%%%%%%%%%  ADVISOR AND ASSISTANT(S) %%%%%%%%%%%%%%%%
 
-\noindent\textsf{\textbf{Advisor}~} \\
+\noindent\textsf{\textbf{Faculty Advisor}~} \\
 \DTLforeach*[\DTLiseq{\type}{r}]{committee}
 {\actitle=title,\first=first,\last=last,\type=type}{
 \hspace{-0.1cm}\textsf{\print@blank{\actitle}\first \ \last~}%
@@ -284,6 +284,23 @@
 
 \renewcommand{\baselinestretch}{1.05}
 
+% \newcommand{\SIGNATURES}{
+% 	\begin{tabular}{ll}
+%         \hspace{-0.82cm}
+% 		\textsf{Advisor's approval}  &\hspace{6cm}
+% 		\textsf{Date: } \\
+%         \hspace{-0.82cm}
+% 		\begin{tabular}{l}
+% 			(\DTLforeach*[\DTLiseq{\type}{r}]{committee}%
+% 			{\actitle=title,\first=first,\last=last,\type=type}{%
+% 				\DTLiffirstrow{}{, }\textsf{\print@blank{\actitle}\first \ \last}%
+% 			})
+% 		\end{tabular}
+% 		&
+% 		\\
+% 	\end{tabular}
+% }
+
 \newcommand{\SIGNATURES}{
 	\begin{tabular}{ll}
 	\hspace{-0.82cm}
@@ -291,7 +308,7 @@
 	(\DTLforeach*[\DTLiseq{\type}{r}]{committee}%
 	{\actitle=title,\first=first,\last=last,\type=type}{%
 	\DTLiffirstrow{}{, }\textsf{\print@blank{\actitle}\first \ \last}):%
-	\hspace{4cm}
+	\hspace{5cm}
 	& \textsf{Date: }
 	}
 	\end{tabular}
