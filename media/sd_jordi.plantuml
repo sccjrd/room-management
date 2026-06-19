@@ -1,0 +1,33 @@
+@startuml
+
+participant "Gestione Aule" as GA
+participant "Planon" as P
+
+GA ->> P : Export reservation batch
+activate P
+
+P -> P : Mark all imported reservations
+activate P
+deactivate P
+
+loop For each received reservation
+    P -> P : Import reservation
+    activate P
+    deactivate P
+    P -> P : Mark reservation as confirmed
+    activate P
+    deactivate P
+end
+
+P -> P : Identify reservations still marked
+activate P
+deactivate P
+P -> P : Cancel unfulfilled reservations
+activate P
+deactivate P
+P -> P : Import newly created reservation\nand mark as confirmed
+activate P
+deactivate P
+
+deactivate P
+@enduml

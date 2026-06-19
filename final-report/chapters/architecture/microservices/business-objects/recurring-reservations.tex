@@ -1,8 +1,8 @@
- are not defined as a single rule in the Planon API. Instead, the client must generate each occurrence and call \texttt{BomRepeatOrder} for every date, passing \texttt{REPEAT\_BEGINDATE}. For efficiency, occurrences can be created in a batch request. This means recurrence logic (weekly rules, end dates, exceptions) has to be implemented in the Room Management stack rather than in Planon itself. I chose to handle it in the frontend, as I talk more in detail in Section~\ref{rrule-section}.
+ are not defined as a single rule in the Planon API. Instead, the client must generate each occurrence and call \texttt{BomRepeatOrder} for every date, passing \texttt{REPEAT\_BEGINDATE}. For efficiency, occurrences can be created in a batch request. This means recurrence logic (weekly rules, end dates, exceptions) has to be implemented in the Room Management stack rather than in Planon itself. I chose to handle it in the frontend, as I talk more in detail in \autoref{rrule-section}.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.80\linewidth]{images/batch-recurring-event-creation.png}
     \caption{Batch request example for \texttt{/execute/UsrReservationMeetingRoom/BomRepeatOrder}}\label{fig:batch-recurring-event-creation}
 \end{figure}
-Figure~\ref{fig:batch-recurring-event-creation} above shows an example of a Batch endpoint call for the 
+\autoref{fig:batch-recurring-event-creation} above shows an example of a Batch endpoint call for the 
 \texttt{BomRepeatOrder} execute call, where each call is assigned an \texttt{id} and a \texttt{body}, in this case formed by the parent reservation Id (Syscode) and the date (REPEAT\_BEGINDATE). 

@@ -1,8 +1,6 @@
 The real problem of having these two systems is how they share their data and keep each other up to date and how instead inside Planon is defined.   
 
- % \andrea{A sequence diagram or some other diagram would be better.} The\andrea{The delta of what? you mean the remainder?}\jordi{yes, better term}
-
-The synchronization strategy uses Planon-provided scripts that re-import reservations in batches, as illustrated in Figure~\ref{fig:sync-diagram}: in the first round, all imported reservations are marked; then, for each received reservation, it is imported and marked as confirmed. Any reservation still marked after this pass is identified as unfulfilled and cancelled in a third round. On the next synchronization cycle, a newly created reservation is imported and marked as confirmed in turn.
+The synchronization strategy uses Planon-provided scripts that re-import reservations in batches, as illustrated in \autoref{fig:sync-diagram}: in the first round, all imported reservations are marked; then, for each received reservation, it is imported and marked as confirmed. Any reservation still marked after this pass is identified as unfulfilled and cancelled in a third round. On the next synchronization cycle, a newly created reservation is imported and marked as confirmed in turn.
 \begin{figure}[H]
     \centering
     \includesvg[width=0.5\linewidth, inkscapelatex=false]{images/svg-diagrams/sync-diagram.svg} 
@@ -11,11 +9,7 @@ The synchronization strategy uses Planon-provided scripts that re-import reserva
 This workflow preserves Planon as the source of truth but adds complexity. Another risk is recurrence. Planon does not expose high-level recurrence rules via the API; instead, how I learned in the hard way, each occurrence must be created explicitly. This shifts responsibility to the application: it must expand recurrence rules into individual dates, manage batch creation, and handle partial failures. These constraints affect both UI design and backend orchestration. 
 
 
-% \andrea{You should elaborate more clearly how complex this is - meaning explaining that a recurrent reservation requires a certain sequence of operations. A sequence diagram that explains that with an example would be probably the best. Detail also what you mean by partial failures and what kind of things can happen.}
-
-At last the are the Business Object (BO)~\cite{planon-business-objects}, defined as a logical unit of functionality that refers to a facility management or real estate concept, for example: properties, work orders, requests, budget types, reservations and many other. Planon has two definitions that resemble a reservation as 
-% \andrea{Spiegherei meglio ed espanderei questo concetto nel testo normale, non come footnote}.
-: reservation created in Planon (UsrReservationMeetingRoom) through its \acrfull{gui} and reservation imported (UsrReservationImported). Both are very similar Data Transfer Objects (DTO), with the main difference being that a UsrReservationImported cannot be modified through Planon's \acrshort{gui}, forcing users that need to edit a reservation created through Gestione Aule to edit it from there.
+At last the are the Business Object (BO)~\cite{planon-business-objects}, defined as a logical unit of functionality that refers to a facility management or real estate concept, for example: properties, work orders, requests, budget types, reservations and many other. Planon has two definitions that resemble a reservation: reservation created in Planon (UsrReservationMeetingRoom) through its \acrfull{gui} and reservation imported (UsrReservationImported). Both are very similar Data Transfer Objects (DTO), with the main difference being that a UsrReservationImported cannot be modified through Planon's \acrshort{gui}, forcing users that need to edit a reservation created through Gestione Aule to edit it from there.
 
 
 \begin{figure}[H]

@@ -1,4 +1,11 @@
 \documentclass[]{usiinfbachelorproject}
+\usepackage{hyperref}
+% Make \autoref refer to subsections (and subsubsections) as "Section"
+
+\renewcommand{\sectionautorefname}{Section}
+\renewcommand{\subsectionautorefname}{Section}
+\renewcommand{\subsubsectionautorefname}{Section}
+
 \makeglossaries\input{acronyms}
 
 \captionsetup{labelfont={bf}}
@@ -52,7 +59,7 @@
 \section{User feedback}\label{user-feedback}
 \input{chapters/user-feedback}
 
-\section{Next Steps}\label{next-steps}
+\section{Future works}\label{next-steps}
 \input{chapters/next-steps}
 
 \newpage

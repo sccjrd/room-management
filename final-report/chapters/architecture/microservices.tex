@@ -1,4 +1,4 @@
-The Inside \acrfull{mc} structure is based on a ASP.NET Core server linking all the Microservices through request methods, integrated with exposed GraphQL calls. The Figure~\ref{fig:architecture-structure-diagram} shows the Room Management System main relations with other Microservices.
+The Inside \acrfull{mc} structure is based on a ASP.NET Core server linking all the Microservices through request methods, integrated with exposed GraphQL calls. The \autoref{fig:architecture-structure-diagram} shows the Room Management System main relations with other Microservices.
 
 I decided to create two separate microservices: Room Management and Planon, in order to keep responsibilities and relationships clearly separated.
 The Planon microservice is responsible for all communication with Planon through its REST APIs~\cite{planon-rest-api}, providing a dedicated integration layer that can be extended in the future if needed with additional Planon BOs~\cite{planon-business-objects}.

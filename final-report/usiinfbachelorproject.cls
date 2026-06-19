@@ -238,8 +238,8 @@
 %%% commmand to add comments in colour
 
 \newboolean{showcomments}
-\setboolean{showcomments}{true}
-% \setboolean{showcomments}{false}
+% \setboolean{showcomments}{true}
+\setboolean{showcomments}{false}
 
 \ifthenelse{\boolean{showcomments}}
     {\newcommand{\nb}[3]{%
@@ -309,7 +309,7 @@
 	{\actitle=title,\first=first,\last=last,\type=type}{%
 	\DTLiffirstrow{}{, }\textsf{\print@blank{\actitle}\first \ \last}):%
 	\hspace{5cm}
-	& \textsf{Date: }
+	& \textsf{Date: 19/06/2026}
 	}
 	\end{tabular}
 	%
